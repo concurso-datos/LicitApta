@@ -1,0 +1,10 @@
+rule_id,description,severity,n_violations,pct_violations
+R01,Proceso marcado como adjudicado pero sin proveedor adjudicado registrado,Alto,0,0.0
+R02,Precio base igual a cero o negativo (valor imposible para un presupuesto),Alto,184,3.68
+R03,Fecha de última publicación ANTERIOR a la fecha de publicación inicial,Alto,0,0.0
+R04,Proceso con apertura 'Cerrado' pero sin estado del procedimiento definido,Medio,0,0.0
+R05,Hay ofertas recibidas pero cero proveedores manifestaron interés (inverso de lo esperado),Medio,22,0.44
+R06,Duración del contrato igual a cero o negativa,Medio,345,6.9
+R07,Proceso activo (estado Abierto) sin URLProceso — no se puede enlazar desde el dashboard,Alto,0,0.0
+R08,Registros sin ID del Proceso (clave primaria del hecho vacía),Crítico,0,0.0
+R09,"Código UNSPSC con formato distinto a 'V<n>.XXXXXXXX' (SECOP usa prefijo 'V1.' + 8 dígitos, ej. 'V1.80111500')",Medio,52,1.04

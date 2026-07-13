@@ -1,0 +1,53 @@
+# LicitApta — configuración de entorno (sin secretos)
+# Copiar a config/settings.yaml y ajustar. El token va en .env, NO aquí.
+
+api:
+  # Endpoint de datos SODA2 (JSON) del dataset SECOP II - Procesos de Contratación.
+  dataset_id: "p6dx-8zbt"
+  domain: "www.datos.gov.co"
+  resource_url: "https://www.datos.gov.co/resource/p6dx-8zbt.json"
+  # Endpoint de metadatos (esquema/columnas) para validación y diccionario.
+  metadata_url: "https://www.datos.gov.co/api/views/p6dx-8zbt.json"
+  timeout_seconds: 60
+  max_retries: 5
+  backoff_base_seconds: 2.0      # espera = backoff_base * (2 ** intento), con jitter
+  backoff_max_seconds: 60.0
+
+ingestion:
+  batch_size: 50000              # $limit por lote (PRD 7.3 / 11.2)
+  # Paginación estable por cursor de sistema :id (validado en Milestone 1:
+  # :id es un token string tipo 'row-xxxx', se ordena y filtra con '>').
+  order_field: ":id"
+  # Modo muestra representativa para desarrollo (mitiga R-01: descargar 8.8M
+  # de filas puede tardar horas). null = descarga completa (backfill).
+  max_rows: 100000               # poner en null para backfill completo
+  # Control de integridad: tolerancia de discrepancia frente a count(*) de la API.
+  integrity_tolerance_pct: 0.1   # ±0.1% (PRD 18, HU-A1)
+  # Acción si se supera la tolerancia: "warn" | "fail" (corrige IC-09).
+  integrity_on_mismatch: "warn"
+
+incremental:
+  # Campo usado para cargas incrementales (nombre real de la API, Milestone 1).
+  cursor_field: "fecha_de_ultima_publicaci"
+  # Comparación inclusiva '>=' para no perder registros del mismo día (corrige R-06).
+  inclusive: true
+  control_file: "data/raw/_control/ultima_fecha_corte.json"
+
+storage:
+  raw_dir: "data/raw"
+  # La Raw Layer se particiona por fecha de descarga (PRD 11.2).
+  raw_partition_template: "fecha_descarga={fecha}"
+  batch_file_template: "lote_{n:04d}.parquet"
+  parquet_compression: "zstd"
+
+schema_validation:
+  # Baseline del esquema esperado (se genera/actualiza junto al diccionario).
+  expected_schema_file: "config/schema_expected.yaml"
+  data_dictionary_md: "docs/diccionario_datos.md"
+  # Si una columna requerida por el pipeline falta -> fail-fast (PRD 9.3, 11.3).
+  fail_on_missing_required: true
+  # Columnas nuevas no esperadas -> solo advertencia, no bloquean (PRD 11.3).
+  warn_on_new_columns: true
+
+logging:
+  config_file: "config/logging.yaml"

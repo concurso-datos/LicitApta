@@ -1,0 +1,164 @@
+{
+  "columns_analyzed": [
+    "conteo_de_respuestas_a_ofertas",
+    "respuestas_al_procedimiento",
+    "proveedores_que_manifestaron",
+    "proveedores_unicos_con"
+  ],
+  "completeness": [
+    {
+      "column": "conteo_de_respuestas_a_ofertas",
+      "n_valid": 5000,
+      "n_null": 0,
+      "n_zero": 4978,
+      "pct_null": 0.0,
+      "pct_zero": 99.56,
+      "pct_complete": 100.0
+    },
+    {
+      "column": "respuestas_al_procedimiento",
+      "n_valid": 5000,
+      "n_null": 0,
+      "n_zero": 4426,
+      "pct_null": 0.0,
+      "pct_zero": 88.52,
+      "pct_complete": 100.0
+    },
+    {
+      "column": "proveedores_que_manifestaron",
+      "n_valid": 5000,
+      "n_null": 0,
+      "n_zero": 5000,
+      "pct_null": 0.0,
+      "pct_zero": 100.0,
+      "pct_complete": 100.0
+    },
+    {
+      "column": "proveedores_unicos_con",
+      "n_valid": 5000,
+      "n_null": 0,
+      "n_zero": 4439,
+      "pct_null": 0.0,
+      "pct_zero": 88.78,
+      "pct_complete": 100.0
+    }
+  ],
+  "stats": [
+    {
+      "column": "conteo_de_respuestas_a_ofertas",
+      "min": 0.0,
+      "max": 64.0,
+      "mean": 0.071,
+      "median": 0.0,
+      "std": 1.639,
+      "q1": 0.0,
+      "q3": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "distribution_bands": {
+        "0_offers": 4978,
+        "1_offer": 3,
+        "2_5_offers": 7,
+        "6_10_offers": 1,
+        "11_plus_offers": 11
+      }
+    },
+    {
+      "column": "respuestas_al_procedimiento",
+      "min": 0.0,
+      "max": 185.0,
+      "mean": 1.078,
+      "median": 0.0,
+      "std": 6.511,
+      "q1": 0.0,
+      "q3": 0.0,
+      "p95": 4.0,
+      "p99": 30.0,
+      "distribution_bands": {
+        "0_offers": 4426,
+        "1_offer": 184,
+        "2_5_offers": 184,
+        "6_10_offers": 74,
+        "11_plus_offers": 132
+      }
+    },
+    {
+      "column": "proveedores_que_manifestaron",
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "distribution_bands": {
+        "0_offers": 5000,
+        "1_offer": 0,
+        "2_5_offers": 0,
+        "6_10_offers": 0,
+        "11_plus_offers": 0
+      }
+    },
+    {
+      "column": "proveedores_unicos_con",
+      "min": 0.0,
+      "max": 185.0,
+      "mean": 0.88,
+      "median": 0.0,
+      "std": 5.54,
+      "q1": 0.0,
+      "q3": 0.0,
+      "p95": 4.0,
+      "p99": 22.0,
+      "distribution_bands": {
+        "0_offers": 4439,
+        "1_offer": 179,
+        "2_5_offers": 197,
+        "6_10_offers": 73,
+        "11_plus_offers": 112
+      }
+    }
+  ],
+  "spearman_correlations": {
+    "conteo_de_respuestas_a_ofertas": {
+      "conteo_de_respuestas_a_ofertas": 1.0,
+      "respuestas_al_procedimiento": 0.201,
+      "proveedores_que_manifestaron": NaN,
+      "proveedores_unicos_con": 0.2
+    },
+    "respuestas_al_procedimiento": {
+      "conteo_de_respuestas_a_ofertas": 0.201,
+      "respuestas_al_procedimiento": 1.0,
+      "proveedores_que_manifestaron": NaN,
+      "proveedores_unicos_con": 0.987
+    },
+    "proveedores_que_manifestaron": {
+      "conteo_de_respuestas_a_ofertas": NaN,
+      "respuestas_al_procedimiento": NaN,
+      "proveedores_que_manifestaron": NaN,
+      "proveedores_unicos_con": NaN
+    },
+    "proveedores_unicos_con": {
+      "conteo_de_respuestas_a_ofertas": 0.2,
+      "respuestas_al_procedimiento": 0.987,
+      "proveedores_que_manifestaron": NaN,
+      "proveedores_unicos_con": 1.0
+    }
+  },
+  "inconsistencies": [
+    {
+      "rule": "conteo_de_respuestas_a_ofertas > respuestas_al_procedimiento",
+      "description": "El conteo de respuestas a ofertas NO debería superar el total de respuestas al procedimiento (regla de subconjunto).",
+      "n_violations": 0,
+      "pct_violations": 0.0
+    },
+    {
+      "rule": "conteo_ofertas > 2 × proveedores_manifestaron_interes",
+      "description": "Casos donde el número de ofertas más que duplica los proveedores que manifestaron interés; puede indicar que el campo de interés está incompleto o que ambos miden cosas distintas.",
+      "n_violations": 22,
+      "pct_violations": 0.44
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "backfill",
+  "fecha_descarga": "2026-07-12",
+  "api_total_rows": 8815647,
+  "rows_written": 5000,
+  "batches_written": 8,
+  "completed": false,
+  "integrity_ok": true,
+  "integrity_diff_pct": 0.0,
+  "completeness": {
+    "id_del_proceso": 100.0,
+    "conteo_de_respuestas_a_ofertas": 100.0,
+    "respuestas_al_procedimiento": 100.0,
+    "proveedores_que_manifestaron": 100.0,
+    "precio_base": 100.0,
+    "modalidad_de_contratacion": 100.0,
+    "codigo_principal_de_categoria": 100.0,
+    "departamento_entidad": 93.28,
+    "fecha_de_publicacion_del": 98.51,
+    "fecha_de_ultima_publicaci": 98.51
+  },
+  "max_cursor_field_value": "2026-07-10T00:00:00.000"
+}

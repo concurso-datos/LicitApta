@@ -1,0 +1,157 @@
+{
+  "precio_base": {
+    "n_total": 5000,
+    "n_null": 0,
+    "n_valid": 5000,
+    "pct_null": 0.0,
+    "n_zero": 184,
+    "n_negative": 0,
+    "min": 0.0,
+    "max": 657754107441.0,
+    "mean": 562274842.32,
+    "median": 15600000.0,
+    "std": 10548568221.32,
+    "percentiles": {
+      "p1": 0.0,
+      "p5": 586410.6,
+      "p10": 2148700.0,
+      "p25": 6195075.0,
+      "p50": 15600000.0,
+      "p75": 40075222.5,
+      "p90": 160144936.8,
+      "p95": 600500000.0,
+      "p99": 6069594956.58
+    },
+    "histogram_log": [
+      {
+        "range": "1–12",
+        "count": 4,
+        "pct": 0.08
+      },
+      {
+        "range": "1874–23101",
+        "count": 2,
+        "pct": 0.04
+      },
+      {
+        "range": "23101–284804",
+        "count": 20,
+        "pct": 0.4
+      },
+      {
+        "range": "284804–3511192",
+        "count": 545,
+        "pct": 10.9
+      },
+      {
+        "range": "3511192–43287613",
+        "count": 3072,
+        "pct": 61.44
+      },
+      {
+        "range": "43287613–533669923",
+        "count": 905,
+        "pct": 18.1
+      },
+      {
+        "range": "533669923–6579332247",
+        "count": 220,
+        "pct": 4.4
+      },
+      {
+        "range": "6579332247–81113083079",
+        "count": 44,
+        "pct": 0.88
+      },
+      {
+        "range": "81113083079–1000000000000",
+        "count": 4,
+        "pct": 0.08
+      }
+    ],
+    "n_extreme_outliers_3iqr": 540,
+    "pct_extreme_outliers": 10.8
+  },
+  "valor_total_adjudicacion": {
+    "n_total": 5000,
+    "n_null": 0,
+    "n_valid": 5000,
+    "pct_null": 0.0,
+    "n_zero": 4503,
+    "n_negative": 0,
+    "min": 0.0,
+    "max": 167023565788.0,
+    "mean": 60396762.29,
+    "median": 0.0,
+    "std": 2373444227.5,
+    "percentiles": {
+      "p1": 0.0,
+      "p5": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 36457613.05,
+      "p99": 682136670.0
+    },
+    "histogram_log": [
+      {
+        "range": "100–811",
+        "count": 1,
+        "pct": 0.02
+      },
+      {
+        "range": "6579–53367",
+        "count": 2,
+        "pct": 0.04
+      },
+      {
+        "range": "53367–432876",
+        "count": 8,
+        "pct": 0.16
+      },
+      {
+        "range": "432876–3511192",
+        "count": 41,
+        "pct": 0.82
+      },
+      {
+        "range": "3511192–28480359",
+        "count": 157,
+        "pct": 3.14
+      },
+      {
+        "range": "28480359–231012970",
+        "count": 182,
+        "pct": 3.64
+      },
+      {
+        "range": "231012970–1873817423",
+        "count": 89,
+        "pct": 1.78
+      },
+      {
+        "range": "1873817423–15199110830",
+        "count": 16,
+        "pct": 0.32
+      },
+      {
+        "range": "123284673944–1000000000000",
+        "count": 1,
+        "pct": 0.02
+      }
+    ],
+    "n_extreme_outliers_3iqr": 497,
+    "pct_extreme_outliers": 9.94
+  },
+  "_relation": {
+    "n_both_present": 484,
+    "ratio_adj_over_base_mean": 0.6276,
+    "ratio_adj_over_base_median": 0.8597,
+    "n_adjudicado_supera_base_10pct": 3,
+    "pct_adjudicado_supera_base_10pct": 0.62,
+    "n_adjudicado_muy_bajo_vs_base": 125,
+    "pct_adjudicado_muy_bajo_vs_base": 25.83
+  }
+}

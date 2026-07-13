@@ -1,0 +1,419 @@
+{
+  "geography": [
+    {
+      "column": "departamento_entidad",
+      "geo_type": "departamento",
+      "n_total_in_df": 5000,
+      "n_null_or_empty": 0,
+      "pct_null_or_empty": 0.0,
+      "n_valid": 5000,
+      "cardinality": 34,
+      "top_20_values": [
+        {
+          "value": "Distrito Capital de Bogotá",
+          "count": 1434
+        },
+        {
+          "value": "Antioquia",
+          "count": 543
+        },
+        {
+          "value": "Valle del Cauca",
+          "count": 350
+        },
+        {
+          "value": "No Definido",
+          "count": 333
+        },
+        {
+          "value": "Santander",
+          "count": 229
+        },
+        {
+          "value": "Cundinamarca",
+          "count": 227
+        },
+        {
+          "value": "Nariño",
+          "count": 144
+        },
+        {
+          "value": "Bolívar",
+          "count": 136
+        },
+        {
+          "value": "Tolima",
+          "count": 128
+        },
+        {
+          "value": "Boyacá",
+          "count": 126
+        },
+        {
+          "value": "Magdalena",
+          "count": 122
+        },
+        {
+          "value": "Norte de Santander",
+          "count": 114
+        },
+        {
+          "value": "Huila",
+          "count": 106
+        },
+        {
+          "value": "Caldas",
+          "count": 104
+        },
+        {
+          "value": "Atlántico",
+          "count": 101
+        },
+        {
+          "value": "Meta",
+          "count": 93
+        },
+        {
+          "value": "Risaralda",
+          "count": 91
+        },
+        {
+          "value": "Cauca",
+          "count": 85
+        },
+        {
+          "value": "Quindío",
+          "count": 78
+        },
+        {
+          "value": "Casanare",
+          "count": 63
+        }
+      ],
+      "case_variants": [],
+      "n_case_variant_groups": 0,
+      "values_with_extra_spaces": [],
+      "n_extra_spaces": 0,
+      "values_with_special_chars": [],
+      "n_special_chars": 0,
+      "all_uppercase_count": 0,
+      "all_lowercase_count": 0,
+      "mixed_case_count": 34,
+      "not_canonical_departamentos": [
+        "Distrito Capital de Bogotá",
+        "No Definido",
+        "San Andrés, Providencia y Santa Catalina"
+      ],
+      "n_not_canonical": 3
+    },
+    {
+      "column": "ciudad_entidad",
+      "geo_type": "municipio",
+      "n_total_in_df": 5000,
+      "n_null_or_empty": 0,
+      "pct_null_or_empty": 0.0,
+      "n_valid": 5000,
+      "cardinality": 500,
+      "top_20_values": [
+        {
+          "value": "No Definido",
+          "count": 1247
+        },
+        {
+          "value": "Bogotá",
+          "count": 862
+        },
+        {
+          "value": "Medellín",
+          "count": 232
+        },
+        {
+          "value": "Cali",
+          "count": 222
+        },
+        {
+          "value": "Bucaramanga",
+          "count": 113
+        },
+        {
+          "value": "Cartagena",
+          "count": 81
+        },
+        {
+          "value": "Cúcuta",
+          "count": 76
+        },
+        {
+          "value": "Popayán",
+          "count": 61
+        },
+        {
+          "value": "Armenia",
+          "count": 60
+        },
+        {
+          "value": "Villavicencio",
+          "count": 60
+        },
+        {
+          "value": "Pereira",
+          "count": 60
+        },
+        {
+          "value": "Pasto",
+          "count": 54
+        },
+        {
+          "value": "Barranquilla",
+          "count": 50
+        },
+        {
+          "value": "Neiva",
+          "count": 49
+        },
+        {
+          "value": "Tunja",
+          "count": 48
+        },
+        {
+          "value": "Santa Marta",
+          "count": 47
+        },
+        {
+          "value": "Yopal",
+          "count": 40
+        },
+        {
+          "value": "Ibagué",
+          "count": 39
+        },
+        {
+          "value": "Manizales",
+          "count": 36
+        },
+        {
+          "value": "Sincelejo",
+          "count": 30
+        }
+      ],
+      "case_variants": [],
+      "n_case_variant_groups": 0,
+      "values_with_extra_spaces": [],
+      "n_extra_spaces": 0,
+      "values_with_special_chars": [],
+      "n_special_chars": 0,
+      "all_uppercase_count": 0,
+      "all_lowercase_count": 0,
+      "mixed_case_count": 500,
+      "not_canonical_departamentos": [],
+      "n_not_canonical": 0
+    },
+    {
+      "column": "departamento_proveedor",
+      "geo_type": "departamento",
+      "n_total_in_df": 5000,
+      "n_null_or_empty": 0,
+      "pct_null_or_empty": 0.0,
+      "n_valid": 5000,
+      "cardinality": 29,
+      "top_20_values": [
+        {
+          "value": "No Definido",
+          "count": 4644
+        },
+        {
+          "value": "Distrito Capital de Bogotá",
+          "count": 125
+        },
+        {
+          "value": "Antioquia",
+          "count": 32
+        },
+        {
+          "value": "Valle del Cauca",
+          "count": 23
+        },
+        {
+          "value": "Cundinamarca",
+          "count": 21
+        },
+        {
+          "value": "Boyacá",
+          "count": 14
+        },
+        {
+          "value": "Cauca",
+          "count": 13
+        },
+        {
+          "value": "Nariño",
+          "count": 12
+        },
+        {
+          "value": "Atlántico",
+          "count": 12
+        },
+        {
+          "value": "Santander",
+          "count": 11
+        },
+        {
+          "value": "Caldas",
+          "count": 11
+        },
+        {
+          "value": "Magdalena",
+          "count": 10
+        },
+        {
+          "value": "Tolima",
+          "count": 8
+        },
+        {
+          "value": "Norte de Santander",
+          "count": 7
+        },
+        {
+          "value": "Bolívar",
+          "count": 6
+        },
+        {
+          "value": "Córdoba",
+          "count": 6
+        },
+        {
+          "value": "Huila",
+          "count": 6
+        },
+        {
+          "value": "Putumayo",
+          "count": 5
+        },
+        {
+          "value": "Quindío",
+          "count": 5
+        },
+        {
+          "value": "Caquetá",
+          "count": 4
+        }
+      ],
+      "case_variants": [],
+      "n_case_variant_groups": 0,
+      "values_with_extra_spaces": [],
+      "n_extra_spaces": 0,
+      "values_with_special_chars": [],
+      "n_special_chars": 0,
+      "all_uppercase_count": 0,
+      "all_lowercase_count": 0,
+      "mixed_case_count": 29,
+      "not_canonical_departamentos": [
+        "No Definido",
+        "Distrito Capital de Bogotá"
+      ],
+      "n_not_canonical": 2
+    },
+    {
+      "column": "ciudad_proveedor",
+      "geo_type": "municipio",
+      "n_total_in_df": 5000,
+      "n_null_or_empty": 0,
+      "pct_null_or_empty": 0.0,
+      "n_valid": 5000,
+      "cardinality": 98,
+      "top_20_values": [
+        {
+          "value": "No Definido",
+          "count": 4712
+        },
+        {
+          "value": "Bogotá",
+          "count": 68
+        },
+        {
+          "value": "Medellín",
+          "count": 18
+        },
+        {
+          "value": "Cali",
+          "count": 16
+        },
+        {
+          "value": "Pasto",
+          "count": 12
+        },
+        {
+          "value": "Barranquilla",
+          "count": 12
+        },
+        {
+          "value": "Popayán",
+          "count": 10
+        },
+        {
+          "value": "Bucaramanga",
+          "count": 8
+        },
+        {
+          "value": "Manizales",
+          "count": 6
+        },
+        {
+          "value": "Tunja",
+          "count": 6
+        },
+        {
+          "value": "Armenia",
+          "count": 5
+        },
+        {
+          "value": "Cartagena",
+          "count": 5
+        },
+        {
+          "value": "Santa Marta",
+          "count": 5
+        },
+        {
+          "value": "Cúcuta",
+          "count": 4
+        },
+        {
+          "value": "Neiva",
+          "count": 4
+        },
+        {
+          "value": "Villavicencio",
+          "count": 4
+        },
+        {
+          "value": "Sincelejo",
+          "count": 3
+        },
+        {
+          "value": "Valledupar",
+          "count": 3
+        },
+        {
+          "value": "Ibagué",
+          "count": 3
+        },
+        {
+          "value": "Florencia",
+          "count": 2
+        }
+      ],
+      "case_variants": [],
+      "n_case_variant_groups": 0,
+      "values_with_extra_spaces": [],
+      "n_extra_spaces": 0,
+      "values_with_special_chars": [],
+      "n_special_chars": 0,
+      "all_uppercase_count": 0,
+      "all_lowercase_count": 0,
+      "mixed_case_count": 98,
+      "not_canonical_departamentos": [],
+      "n_not_canonical": 0
+    }
+  ]
+}

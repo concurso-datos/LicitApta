@@ -1,0 +1,19 @@
+{
+  "dataset_id": "p6dx-8zbt",
+  "fecha_descarga": "2026-07-12",
+  "last_cursor": "row-sz9w~x934_7hn6",
+  "batches_written": 8,
+  "rows_written": 5000,
+  "completed": false,
+  "api_total_rows": 8815647,
+  "files": [
+    "data/raw/fecha_descarga=2026-07-12/lote_0001.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0002.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0003.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0004.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0005.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0006.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0007.parquet",
+    "data/raw/fecha_descarga=2026-07-12/lote_0008.parquet"
+  ]
+}

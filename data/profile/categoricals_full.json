@@ -1,0 +1,5615 @@
+{
+  "categoricals": [
+    {
+      "column": "entidad",
+      "cardinality": 1847,
+      "top_values": [
+        {
+          "value": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+          "count": 67,
+          "pct": 1.34
+        },
+        {
+          "value": "(Secretaría Distrital de Integración Social)",
+          "count": 53,
+          "pct": 1.06
+        },
+        {
+          "value": "AGENCIA NACIONAL DE TIERRAS - ANT",
+          "count": 41,
+          "pct": 0.82
+        },
+        {
+          "value": "INSTITUCIÓN UNIVERSITARIA ITM",
+          "count": 33,
+          "pct": 0.66
+        },
+        {
+          "value": "IGAC Sede Central *",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "INSTITUTO COLOMBIANO AGROPECUARIO - ICA",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "ALCALDÍA DE POPAYÁN",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "LA CORPORACION COLOMBIANA DE INVESTIGACION AGROPECUARIA - AGROSAVIA",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "DEPARTAMENTO DE SANTANDER",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "MINSALUD",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "INVIAS",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "SECRETARIA DE EDUCACION DEL DISTRITO",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "GOBIERNO DEPARTAMENTAL",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "INSTITUTO DEL DEPORTE, LA EDUCACIÓN FÍSICA Y LA RECREACIÒN DEL VALLE DEL CAUCA (INDERVALLE)",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "ESE HOSPITAL MANUEL URIBE ANGEL",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "UNIDAD ADMINISTRATIVA ESPECIAL DE GESTION DE RESTITUCION DE TIERRAS DESPOJADAS**",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN",
+          "count": 19,
+          "pct": 0.38
+        }
+      ],
+      "rare_values_count": 1841,
+      "rare_values_sample": [
+        {
+          "value": "COLEGIO GABRIEL BETANCOURT MEJIA I.E.D",
+          "count": 1
+        },
+        {
+          "value": "MUNICIPIO DE SAN MIGUEL PUTUMAYO",
+          "count": 1
+        },
+        {
+          "value": "FONDO NACIONAL DE VIVIENDA",
+          "count": 1
+        },
+        {
+          "value": "Concejo Municipal de Bello",
+          "count": 1
+        },
+        {
+          "value": "COLEGIO CIUDAD DE MONTREAL IED",
+          "count": 1
+        },
+        {
+          "value": "ASAMBLEA DEPARTAMENTAL DE CASANARE1",
+          "count": 1
+        },
+        {
+          "value": "AGENCIA LOGÍSTICA DE GESTIÓN INMOBILIARIA Y DE SERVICIOS DE CUNDINAMARCA",
+          "count": 1
+        },
+        {
+          "value": "ALCALDIA MUNICIPAL CONTRATACION SANTANDER",
+          "count": 1
+        },
+        {
+          "value": "INSTITUCION EDUCATIVA TECNICA AGROPECUARIA LA BUENA ESPERANZA",
+          "count": 1
+        },
+        {
+          "value": "ALCALDÍA MUNICIPAL DE SASAIMA",
+          "count": 1
+        },
+        {
+          "value": "INSTITUTO DE CULTURA, RECREACION Y DEPORTE DE PITALITO",
+          "count": 1
+        },
+        {
+          "value": "INSTITUTO MUNICIPAL PARA EL DEPORTE Y LA RECREACION DE CANDELARIA",
+          "count": 1
+        },
+        {
+          "value": "INSTITUCIÓN EDUCATIVA MARÍA AUXILIADORA",
+          "count": 1
+        },
+        {
+          "value": "INSTITUCIÓN EDUCATIVA DEPARTAMENTAL CARMEN DE CARUPA",
+          "count": 1
+        },
+        {
+          "value": "E.S.E HOSPITAL JORGE JULIO GUZMAN.",
+          "count": 1
+        },
+        {
+          "value": "EMPRESA SOCIAL DEL ESTADO CENTRO DE SALUD CON CAMA DE ARROYOHONDO",
+          "count": 1
+        },
+        {
+          "value": "INSTITUCION EDUCATIVA SUCRE**",
+          "count": 1
+        },
+        {
+          "value": "ICBF REGIONAL GUAINIA",
+          "count": 1
+        },
+        {
+          "value": "CORPORACION DE CULTURA Y TURISMO DE ARMENIA",
+          "count": 1
+        },
+        {
+          "value": "HOSPITAL SAN VICENTE DE PAUL FRESNO TOLIMA",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": [
+        "'INSTITUCION EDUCATIVA SUCRE**' ↔ 'INSTITUCION EDUCATIVA SUCRE'"
+      ]
+    },
+    {
+      "column": "departamento_entidad",
+      "cardinality": 34,
+      "top_values": [
+        {
+          "value": "Distrito Capital de Bogotá",
+          "count": 1434,
+          "pct": 28.68
+        },
+        {
+          "value": "Antioquia",
+          "count": 543,
+          "pct": 10.86
+        },
+        {
+          "value": "Valle del Cauca",
+          "count": 350,
+          "pct": 7.0
+        },
+        {
+          "value": "No Definido",
+          "count": 333,
+          "pct": 6.66
+        },
+        {
+          "value": "Santander",
+          "count": 229,
+          "pct": 4.58
+        },
+        {
+          "value": "Cundinamarca",
+          "count": 227,
+          "pct": 4.54
+        },
+        {
+          "value": "Nariño",
+          "count": 144,
+          "pct": 2.88
+        },
+        {
+          "value": "Bolívar",
+          "count": 136,
+          "pct": 2.72
+        },
+        {
+          "value": "Tolima",
+          "count": 128,
+          "pct": 2.56
+        },
+        {
+          "value": "Boyacá",
+          "count": 126,
+          "pct": 2.52
+        },
+        {
+          "value": "Magdalena",
+          "count": 122,
+          "pct": 2.44
+        },
+        {
+          "value": "Norte de Santander",
+          "count": 114,
+          "pct": 2.28
+        },
+        {
+          "value": "Huila",
+          "count": 106,
+          "pct": 2.12
+        },
+        {
+          "value": "Caldas",
+          "count": 104,
+          "pct": 2.08
+        },
+        {
+          "value": "Atlántico",
+          "count": 101,
+          "pct": 2.02
+        },
+        {
+          "value": "Meta",
+          "count": 93,
+          "pct": 1.86
+        },
+        {
+          "value": "Risaralda",
+          "count": 91,
+          "pct": 1.82
+        },
+        {
+          "value": "Cauca",
+          "count": 85,
+          "pct": 1.7
+        },
+        {
+          "value": "Quindío",
+          "count": 78,
+          "pct": 1.56
+        },
+        {
+          "value": "Casanare",
+          "count": 63,
+          "pct": 1.26
+        }
+      ],
+      "rare_values_count": 6,
+      "rare_values_sample": [
+        {
+          "value": "Guaviare",
+          "count": 1
+        },
+        {
+          "value": "Vichada",
+          "count": 2
+        },
+        {
+          "value": "Guainía",
+          "count": 3
+        },
+        {
+          "value": "Vaupés",
+          "count": 8
+        },
+        {
+          "value": "Amazonas",
+          "count": 10
+        },
+        {
+          "value": "Chocó",
+          "count": 19
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "ciudad_entidad",
+      "cardinality": 500,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 1247,
+          "pct": 24.94
+        },
+        {
+          "value": "Bogotá",
+          "count": 862,
+          "pct": 17.24
+        },
+        {
+          "value": "Medellín",
+          "count": 232,
+          "pct": 4.64
+        },
+        {
+          "value": "Cali",
+          "count": 222,
+          "pct": 4.44
+        },
+        {
+          "value": "Bucaramanga",
+          "count": 113,
+          "pct": 2.26
+        },
+        {
+          "value": "Cartagena",
+          "count": 81,
+          "pct": 1.62
+        },
+        {
+          "value": "Cúcuta",
+          "count": 76,
+          "pct": 1.52
+        },
+        {
+          "value": "Popayán",
+          "count": 61,
+          "pct": 1.22
+        },
+        {
+          "value": "Armenia",
+          "count": 60,
+          "pct": 1.2
+        },
+        {
+          "value": "Villavicencio",
+          "count": 60,
+          "pct": 1.2
+        },
+        {
+          "value": "Pereira",
+          "count": 60,
+          "pct": 1.2
+        },
+        {
+          "value": "Pasto",
+          "count": 54,
+          "pct": 1.08
+        },
+        {
+          "value": "Barranquilla",
+          "count": 50,
+          "pct": 1.0
+        },
+        {
+          "value": "Neiva",
+          "count": 49,
+          "pct": 0.98
+        },
+        {
+          "value": "Tunja",
+          "count": 48,
+          "pct": 0.96
+        },
+        {
+          "value": "Santa Marta",
+          "count": 47,
+          "pct": 0.94
+        },
+        {
+          "value": "Yopal",
+          "count": 40,
+          "pct": 0.8
+        },
+        {
+          "value": "Ibagué",
+          "count": 39,
+          "pct": 0.78
+        },
+        {
+          "value": "Manizales",
+          "count": 36,
+          "pct": 0.72
+        },
+        {
+          "value": "Sincelejo",
+          "count": 30,
+          "pct": 0.6
+        }
+      ],
+      "rare_values_count": 477,
+      "rare_values_sample": [
+        {
+          "value": "Contratación",
+          "count": 1
+        },
+        {
+          "value": "Ciudad Bolívar",
+          "count": 1
+        },
+        {
+          "value": "Puerto Guzmán",
+          "count": 1
+        },
+        {
+          "value": "Arroyohondo",
+          "count": 1
+        },
+        {
+          "value": "Puerto Nare",
+          "count": 1
+        },
+        {
+          "value": "Caloto",
+          "count": 1
+        },
+        {
+          "value": "Aquitania",
+          "count": 1
+        },
+        {
+          "value": "Galán",
+          "count": 1
+        },
+        {
+          "value": "Pauna",
+          "count": 1
+        },
+        {
+          "value": "Oiba",
+          "count": 1
+        },
+        {
+          "value": "Jambaló",
+          "count": 1
+        },
+        {
+          "value": "Pupiales",
+          "count": 1
+        },
+        {
+          "value": "Caparrapí",
+          "count": 1
+        },
+        {
+          "value": "Guateque",
+          "count": 1
+        },
+        {
+          "value": "Santiago De Tolú",
+          "count": 1
+        },
+        {
+          "value": "Anza",
+          "count": 1
+        },
+        {
+          "value": "San Onofre",
+          "count": 1
+        },
+        {
+          "value": "San Jacinto",
+          "count": 1
+        },
+        {
+          "value": "Cumbal",
+          "count": 1
+        },
+        {
+          "value": "María La Baja",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "ordenentidad",
+      "cardinality": 3,
+      "top_values": [
+        {
+          "value": "Territorial",
+          "count": 3221,
+          "pct": 64.42
+        },
+        {
+          "value": "Nacional",
+          "count": 1705,
+          "pct": 34.1
+        },
+        {
+          "value": "Corporación Autónoma",
+          "count": 74,
+          "pct": 1.48
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "codigo_pci",
+      "cardinality": 2,
+      "top_values": [
+        {
+          "value": "Centralizada",
+          "count": 4161,
+          "pct": 83.22
+        },
+        {
+          "value": "Descentralizada",
+          "count": 839,
+          "pct": 16.78
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "ppi",
+      "cardinality": 1848,
+      "top_values": [
+        {
+          "value": "700698038",
+          "count": 67,
+          "pct": 1.34
+        },
+        {
+          "value": "702271321",
+          "count": 53,
+          "pct": 1.06
+        },
+        {
+          "value": "702066010",
+          "count": 41,
+          "pct": 0.82
+        },
+        {
+          "value": "703000075",
+          "count": 33,
+          "pct": 0.66
+        },
+        {
+          "value": "700663107",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "702523150",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "702769076",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "702729500",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "703038141",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "718046428",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "701515082",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "700637051",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "700676059",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "701321135",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "702192410",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "701715203",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "703301051",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "703949024",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "700447030",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "700774011",
+          "count": 19,
+          "pct": 0.38
+        }
+      ],
+      "rare_values_count": 1842,
+      "rare_values_sample": [
+        {
+          "value": "703916536",
+          "count": 1
+        },
+        {
+          "value": "712452853",
+          "count": 1
+        },
+        {
+          "value": "700740038",
+          "count": 1
+        },
+        {
+          "value": "706106986",
+          "count": 1
+        },
+        {
+          "value": "704193986",
+          "count": 1
+        },
+        {
+          "value": "712160035",
+          "count": 1
+        },
+        {
+          "value": "701552135",
+          "count": 1
+        },
+        {
+          "value": "704329150",
+          "count": 1
+        },
+        {
+          "value": "718990880",
+          "count": 1
+        },
+        {
+          "value": "700551039",
+          "count": 1
+        },
+        {
+          "value": "703821967",
+          "count": 1
+        },
+        {
+          "value": "706159043",
+          "count": 1
+        },
+        {
+          "value": "718218415",
+          "count": 1
+        },
+        {
+          "value": "705708501",
+          "count": 1
+        },
+        {
+          "value": "718665748",
+          "count": 1
+        },
+        {
+          "value": "710828278",
+          "count": 1
+        },
+        {
+          "value": "719184087",
+          "count": 1
+        },
+        {
+          "value": "704180900",
+          "count": 1
+        },
+        {
+          "value": "701855249",
+          "count": 1
+        },
+        {
+          "value": "704573468",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "fase",
+      "cardinality": 11,
+      "top_values": [
+        {
+          "value": "Presentación de oferta",
+          "count": 4351,
+          "pct": 87.02
+        },
+        {
+          "value": "Fase de ofertas",
+          "count": 441,
+          "pct": 8.82
+        },
+        {
+          "value": "Presentación de observaciones",
+          "count": 88,
+          "pct": 1.76
+        },
+        {
+          "value": "Manifestación de interés (Menor Cuantía)",
+          "count": 43,
+          "pct": 0.86
+        },
+        {
+          "value": "<NULL>",
+          "count": 43,
+          "pct": 0.86
+        },
+        {
+          "value": "Fase de Selección (Presentación de ofertas)",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "Clarification submission",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Selección de ofertas (borrador)",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Estimate Phase",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Proceso de ofertas",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "Pré-Calificación de competidores",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 6,
+      "rare_values_sample": [
+        {
+          "value": "Pré-Calificación de competidores",
+          "count": 1
+        },
+        {
+          "value": "Proceso de ofertas",
+          "count": 2
+        },
+        {
+          "value": "Selección de ofertas (borrador)",
+          "count": 3
+        },
+        {
+          "value": "Estimate Phase",
+          "count": 3
+        },
+        {
+          "value": "Clarification submission",
+          "count": 11
+        },
+        {
+          "value": "Fase de Selección (Presentación de ofertas)",
+          "count": 14
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "modalidad_de_contratacion",
+      "cardinality": 15,
+      "top_values": [
+        {
+          "value": "Contratación directa",
+          "count": 2246,
+          "pct": 44.92
+        },
+        {
+          "value": "Contratación régimen especial",
+          "count": 1939,
+          "pct": 38.78
+        },
+        {
+          "value": "Mínima cuantía",
+          "count": 240,
+          "pct": 4.8
+        },
+        {
+          "value": "Selección Abreviada de Menor Cuantía",
+          "count": 146,
+          "pct": 2.92
+        },
+        {
+          "value": "Selección abreviada subasta inversa",
+          "count": 115,
+          "pct": 2.3
+        },
+        {
+          "value": "Solicitud de información a los Proveedores",
+          "count": 89,
+          "pct": 1.78
+        },
+        {
+          "value": "Contratación régimen especial (con ofertas)",
+          "count": 67,
+          "pct": 1.34
+        },
+        {
+          "value": "Contratación Directa (con ofertas)",
+          "count": 66,
+          "pct": 1.32
+        },
+        {
+          "value": "Concurso de méritos abierto",
+          "count": 27,
+          "pct": 0.54
+        },
+        {
+          "value": "Licitación pública Obra Publica",
+          "count": 26,
+          "pct": 0.52
+        },
+        {
+          "value": "Licitación pública",
+          "count": 26,
+          "pct": 0.52
+        },
+        {
+          "value": "Licitación Pública Acuerdo Marco de Precios",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Enajenación de bienes con subasta",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "Subasta de prueba",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 4,
+      "rare_values_sample": [
+        {
+          "value": "Enajenación de bienes con subasta",
+          "count": 1
+        },
+        {
+          "value": "Subasta de prueba",
+          "count": 1
+        },
+        {
+          "value": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+          "count": 4
+        },
+        {
+          "value": "Licitación Pública Acuerdo Marco de Precios",
+          "count": 7
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "justificaci_n_modalidad_de",
+      "cardinality": 30,
+      "top_values": [
+        {
+          "value": "Servicios profesionales y apoyo a la gestión",
+          "count": 2123,
+          "pct": 42.46
+        },
+        {
+          "value": "Regla aplicable",
+          "count": 1296,
+          "pct": 25.92
+        },
+        {
+          "value": "Decreto 092 de 2017",
+          "count": 710,
+          "pct": 14.2
+        },
+        {
+          "value": "Presupuesto inferior al 10% de la menor cuantía",
+          "count": 240,
+          "pct": 4.8
+        },
+        {
+          "value": "Presupuesto menor al 10% de la Menor Cuantía",
+          "count": 127,
+          "pct": 2.54
+        },
+        {
+          "value": "Suministro de bienes y servicios de características técnicas uniformes y común utilización",
+          "count": 115,
+          "pct": 2.3
+        },
+        {
+          "value": "No Defenido",
+          "count": 68,
+          "pct": 1.36
+        },
+        {
+          "value": "No",
+          "count": 53,
+          "pct": 1.06
+        },
+        {
+          "value": "Ley 1150 de 2007",
+          "count": 51,
+          "pct": 1.02
+        },
+        {
+          "value": "Contratos o convenios Interadministrativos (valor cero)",
+          "count": 41,
+          "pct": 0.82
+        },
+        {
+          "value": "Arrendamiento de inmuebles",
+          "count": 30,
+          "pct": 0.6
+        },
+        {
+          "value": "No existe pluralidad de oferentes en el mercado",
+          "count": 29,
+          "pct": 0.58
+        },
+        {
+          "value": "Contratos o convenios Interadministrativos (con valor)",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "Contratos para el desarrollo de actividades científicas y tecnológicas",
+          "count": 19,
+          "pct": 0.38
+        },
+        {
+          "value": "Ejecución de trabajos artísticos",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "Prestamo de uso",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Prestación de servicios de salud",
+          "count": 9,
+          "pct": 0.18
+        },
+        {
+          "value": "Artículo 49, Decreto 1510 de 2013",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Defensa y seguridad nacional",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Urgencia manifiesta",
+          "count": 6,
+          "pct": 0.12
+        }
+      ],
+      "rare_values_count": 18,
+      "rare_values_sample": [
+        {
+          "value": "Artículo 99 del Decreto 1510 de 2013",
+          "count": 1
+        },
+        {
+          "value": "Contratos de bienes y servicios sujetos a reserva",
+          "count": 1
+        },
+        {
+          "value": "Adquisición de inmuebles",
+          "count": 1
+        },
+        {
+          "value": "Contratación de empresas industriales y comerciales del Estado",
+          "count": 1
+        },
+        {
+          "value": "Programas de protección de personas amenazadas, desmovilización y reincorporación",
+          "count": 1
+        },
+        {
+          "value": "Contratos interadministrativos",
+          "count": 1
+        },
+        {
+          "value": "Convenios Solidarios Regimen articulo 92 Ley 2166 de 2021",
+          "count": 2
+        },
+        {
+          "value": "Ley 1150 de 2008",
+          "count": 2
+        },
+        {
+          "value": "Operaciones de Crédito Público",
+          "count": 3
+        },
+        {
+          "value": "Proceso de licitación pública declarado desierto",
+          "count": 5
+        },
+        {
+          "value": "Urgencia manifiesta",
+          "count": 6
+        },
+        {
+          "value": "Artículo 49, Decreto 1510 de 2013",
+          "count": 7
+        },
+        {
+          "value": "Defensa y seguridad nacional",
+          "count": 7
+        },
+        {
+          "value": "Prestación de servicios de salud",
+          "count": 9
+        },
+        {
+          "value": "Prestamo de uso",
+          "count": 11
+        },
+        {
+          "value": "Ejecución de trabajos artísticos",
+          "count": 18
+        },
+        {
+          "value": "Contratos para el desarrollo de actividades científicas y tecnológicas",
+          "count": 19
+        },
+        {
+          "value": "Contratos o convenios Interadministrativos (con valor)",
+          "count": 22
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "duracion",
+      "cardinality": 349,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 345,
+          "pct": 6.9
+        },
+        {
+          "value": "3",
+          "count": 322,
+          "pct": 6.44
+        },
+        {
+          "value": "4",
+          "count": 316,
+          "pct": 6.32
+        },
+        {
+          "value": "6",
+          "count": 291,
+          "pct": 5.82
+        },
+        {
+          "value": "2",
+          "count": 281,
+          "pct": 5.62
+        },
+        {
+          "value": "1",
+          "count": 235,
+          "pct": 4.7
+        },
+        {
+          "value": "5",
+          "count": 217,
+          "pct": 4.34
+        },
+        {
+          "value": "30",
+          "count": 176,
+          "pct": 3.52
+        },
+        {
+          "value": "8",
+          "count": 165,
+          "pct": 3.3
+        },
+        {
+          "value": "7",
+          "count": 139,
+          "pct": 2.78
+        },
+        {
+          "value": "10",
+          "count": 124,
+          "pct": 2.48
+        },
+        {
+          "value": "12",
+          "count": 94,
+          "pct": 1.88
+        },
+        {
+          "value": "11",
+          "count": 87,
+          "pct": 1.74
+        },
+        {
+          "value": "9",
+          "count": 84,
+          "pct": 1.68
+        },
+        {
+          "value": "90",
+          "count": 84,
+          "pct": 1.68
+        },
+        {
+          "value": "60",
+          "count": 81,
+          "pct": 1.62
+        },
+        {
+          "value": "120",
+          "count": 72,
+          "pct": 1.44
+        },
+        {
+          "value": "15",
+          "count": 69,
+          "pct": 1.38
+        },
+        {
+          "value": "180",
+          "count": 65,
+          "pct": 1.3
+        },
+        {
+          "value": "45",
+          "count": 63,
+          "pct": 1.26
+        }
+      ],
+      "rare_values_count": 323,
+      "rare_values_sample": [
+        {
+          "value": "362",
+          "count": 1
+        },
+        {
+          "value": "260",
+          "count": 1
+        },
+        {
+          "value": "261",
+          "count": 1
+        },
+        {
+          "value": "740",
+          "count": 1
+        },
+        {
+          "value": "278",
+          "count": 1
+        },
+        {
+          "value": "229",
+          "count": 1
+        },
+        {
+          "value": "250",
+          "count": 1
+        },
+        {
+          "value": "227",
+          "count": 1
+        },
+        {
+          "value": "131",
+          "count": 1
+        },
+        {
+          "value": "1095",
+          "count": 1
+        },
+        {
+          "value": "1119",
+          "count": 1
+        },
+        {
+          "value": "191",
+          "count": 1
+        },
+        {
+          "value": "394",
+          "count": 1
+        },
+        {
+          "value": "268",
+          "count": 1
+        },
+        {
+          "value": "299",
+          "count": 1
+        },
+        {
+          "value": "914",
+          "count": 1
+        },
+        {
+          "value": "196",
+          "count": 1
+        },
+        {
+          "value": "308",
+          "count": 1
+        },
+        {
+          "value": "768",
+          "count": 1
+        },
+        {
+          "value": "272",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "unidad_de_duracion",
+      "cardinality": 6,
+      "top_values": [
+        {
+          "value": "día(s)",
+          "count": 2905,
+          "pct": 58.1
+        },
+        {
+          "value": "Mes(es)",
+          "count": 2050,
+          "pct": 41.0
+        },
+        {
+          "value": "Año(s)",
+          "count": 33,
+          "pct": 0.66
+        },
+        {
+          "value": "Hora(s)",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Semana(s)",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "No Especificado",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 3,
+      "rare_values_sample": [
+        {
+          "value": "No Especificado",
+          "count": 1
+        },
+        {
+          "value": "Semana(s)",
+          "count": 4
+        },
+        {
+          "value": "Hora(s)",
+          "count": 7
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "ciudad_de_la_unidad_de",
+      "cardinality": 538,
+      "top_values": [
+        {
+          "value": "Bogotá",
+          "count": 1044,
+          "pct": 20.88
+        },
+        {
+          "value": "No Aplica",
+          "count": 925,
+          "pct": 18.5
+        },
+        {
+          "value": "Medellín",
+          "count": 242,
+          "pct": 4.84
+        },
+        {
+          "value": "Cali",
+          "count": 213,
+          "pct": 4.26
+        },
+        {
+          "value": "Bucaramanga",
+          "count": 103,
+          "pct": 2.06
+        },
+        {
+          "value": "Pasto",
+          "count": 91,
+          "pct": 1.82
+        },
+        {
+          "value": "Cartagena",
+          "count": 89,
+          "pct": 1.78
+        },
+        {
+          "value": "Neiva",
+          "count": 62,
+          "pct": 1.24
+        },
+        {
+          "value": "Popayán",
+          "count": 55,
+          "pct": 1.1
+        },
+        {
+          "value": "Pereira",
+          "count": 54,
+          "pct": 1.08
+        },
+        {
+          "value": "Cúcuta",
+          "count": 53,
+          "pct": 1.06
+        },
+        {
+          "value": "Ibagué",
+          "count": 51,
+          "pct": 1.02
+        },
+        {
+          "value": "Barranquilla",
+          "count": 45,
+          "pct": 0.9
+        },
+        {
+          "value": "Manizales",
+          "count": 44,
+          "pct": 0.88
+        },
+        {
+          "value": "Santa Marta",
+          "count": 44,
+          "pct": 0.88
+        },
+        {
+          "value": "Tunja",
+          "count": 43,
+          "pct": 0.86
+        },
+        {
+          "value": "Villavicencio",
+          "count": 40,
+          "pct": 0.8
+        },
+        {
+          "value": "Florencia",
+          "count": 38,
+          "pct": 0.76
+        },
+        {
+          "value": "Envigado",
+          "count": 38,
+          "pct": 0.76
+        },
+        {
+          "value": "Armenia",
+          "count": 37,
+          "pct": 0.74
+        }
+      ],
+      "rare_values_count": 512,
+      "rare_values_sample": [
+        {
+          "value": "Contratación",
+          "count": 1
+        },
+        {
+          "value": "Ciudad Bolívar",
+          "count": 1
+        },
+        {
+          "value": "Puerto Guzmán",
+          "count": 1
+        },
+        {
+          "value": "Arroyohondo",
+          "count": 1
+        },
+        {
+          "value": "Fresno",
+          "count": 1
+        },
+        {
+          "value": "San Vicente De Chucurí",
+          "count": 1
+        },
+        {
+          "value": "Caloto",
+          "count": 1
+        },
+        {
+          "value": "El Paso",
+          "count": 1
+        },
+        {
+          "value": "Aquitania",
+          "count": 1
+        },
+        {
+          "value": "Galán",
+          "count": 1
+        },
+        {
+          "value": "San Miguel",
+          "count": 1
+        },
+        {
+          "value": "Oiba",
+          "count": 1
+        },
+        {
+          "value": "Jambaló",
+          "count": 1
+        },
+        {
+          "value": "El Calvario",
+          "count": 1
+        },
+        {
+          "value": "San Pablo De Borbur",
+          "count": 1
+        },
+        {
+          "value": "Caparrapí",
+          "count": 1
+        },
+        {
+          "value": "Guateque",
+          "count": 1
+        },
+        {
+          "value": "Santiago De Tolú",
+          "count": 1
+        },
+        {
+          "value": "Anza",
+          "count": 1
+        },
+        {
+          "value": "San Onofre",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "nombre_de_la_unidad_de",
+      "cardinality": 1887,
+      "top_values": [
+        {
+          "value": "CONTRATACION",
+          "count": 149,
+          "pct": 2.98
+        },
+        {
+          "value": "SECRETARIA GENERAL",
+          "count": 61,
+          "pct": 1.22
+        },
+        {
+          "value": "OFICINA DE CONTRATACION",
+          "count": 57,
+          "pct": 1.14
+        },
+        {
+          "value": "SUBDIRECCION DE CONTRATACION",
+          "count": 55,
+          "pct": 1.1
+        },
+        {
+          "value": "GESTIÓN CONTRACTUAL",
+          "count": 54,
+          "pct": 1.08
+        },
+        {
+          "value": "UNIDAD DE CONTRATACION",
+          "count": 51,
+          "pct": 1.02
+        },
+        {
+          "value": "GESTION CONTRACTUAL",
+          "count": 41,
+          "pct": 0.82
+        },
+        {
+          "value": "DIRECCION DE CONTRATACION",
+          "count": 40,
+          "pct": 0.8
+        },
+        {
+          "value": "GRUPO GESTION CONTRACTUAL",
+          "count": 38,
+          "pct": 0.76
+        },
+        {
+          "value": "GERENCIA",
+          "count": 37,
+          "pct": 0.74
+        },
+        {
+          "value": "OFICINA JURIDICA",
+          "count": 34,
+          "pct": 0.68
+        },
+        {
+          "value": "CONTRATOS",
+          "count": 32,
+          "pct": 0.64
+        },
+        {
+          "value": "CONTRATACIÓN",
+          "count": 31,
+          "pct": 0.62
+        },
+        {
+          "value": "SECRETARIA DE SALUD",
+          "count": 30,
+          "pct": 0.6
+        },
+        {
+          "value": "GRUPO DE CONTRATACION",
+          "count": 30,
+          "pct": 0.6
+        },
+        {
+          "value": "RECTORIA",
+          "count": 27,
+          "pct": 0.54
+        },
+        {
+          "value": "Gestión Contractual",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "UNIDAD DE CONTRATACIÓN GESTIÓN CONTRACTUAL MINSALUD",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "SECRETARIA DE INFRAESTRUCTURA",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "SECRETARIA DE GOBIERNO",
+          "count": 22,
+          "pct": 0.44
+        }
+      ],
+      "rare_values_count": 1871,
+      "rare_values_sample": [
+        {
+          "value": "ALCALDÍA SAN MIGUEL",
+          "count": 1
+        },
+        {
+          "value": "FONDO NACIONAL DE VIVIENDA",
+          "count": 1
+        },
+        {
+          "value": "Dirección Territorial Cauca",
+          "count": 1
+        },
+        {
+          "value": "SUBDIRECCION DE ESCENARIOS DEPORTIVOS",
+          "count": 1
+        },
+        {
+          "value": "CONTRATACIÓN GIRARDOTA",
+          "count": 1
+        },
+        {
+          "value": "CONTRATACIÓN Y COMPRAS",
+          "count": 1
+        },
+        {
+          "value": "COLEGIO CIUDAD DE MONTREAL IED",
+          "count": 1
+        },
+        {
+          "value": "SECRETARIA DE OBRAS PUBLICAS",
+          "count": 1
+        },
+        {
+          "value": "SECRETARÍA DE DESARROLLO ADMINISTRATIVO -DADI",
+          "count": 1
+        },
+        {
+          "value": "Dirección de Contratación Estatal",
+          "count": 1
+        },
+        {
+          "value": "EIC - Oficina Asesora Jurídica",
+          "count": 1
+        },
+        {
+          "value": "Direccion de Contratacion DISTRITO DE RIOHACHA",
+          "count": 1
+        },
+        {
+          "value": "AGENCIA CULTURAL IPIALES",
+          "count": 1
+        },
+        {
+          "value": "CONTRATACIÓN IMRDS",
+          "count": 1
+        },
+        {
+          "value": "Compras de Bienes",
+          "count": 1
+        },
+        {
+          "value": "CORDOBA",
+          "count": 1
+        },
+        {
+          "value": "CONTRATACION ICRD",
+          "count": 1
+        },
+        {
+          "value": "IMDERCAN",
+          "count": 1
+        },
+        {
+          "value": "Unidad Administrativa y Financiera HJJG",
+          "count": 1
+        },
+        {
+          "value": "ESE ARROYOHONDO",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": [
+        "'Contratación Directa' ↔ 'CONTRATACION DIRECTA'",
+        "'Gestión Contractual' ↔ 'GESTION CONTRACTUAL'",
+        "'SECRETARIA DE CONTRATACIÒN' ↔ 'SECRETARÍA DE CONTRATACIÓN'",
+        "'SECRETARÍA DE SALUD' ↔ 'SECRETARIA DE SALUD'",
+        "'Gestión Contractual' ↔ 'Gestión contractual'",
+        "'CONTRATACIÓN' ↔ 'Contratación'",
+        "'CONTRATACIÓN' ↔ 'CONTRATACION'",
+        "'Gestión Contractual' ↔ 'GESTIÓN CONTRACTUAL'",
+        "'OFICINA JURÍDICA' ↔ 'Oficina Jurídica'",
+        "'DIRECCION DE CONTRATACION' ↔ 'DIRECCIÓN DE CONTRATACIÓN'",
+        "'SECRETARIA GENERAL' ↔ 'Secretaria General'",
+        "'AREA DE CONTRATACION' ↔ 'ÁREA DE CONTRATACIÓN'",
+        "'OFICINA JURÍDICA' ↔ 'OFICINA JURIDICA'",
+        "'SECRETARIA GENERAL' ↔ 'SECRETARÍA GENERAL'",
+        "'OFICINA DE CONTRATACION' ↔ 'OFICINA DE CONTRATACIÓN'",
+        "'SUBDIRECCION DE CONTRATACION' ↔ 'SUBDIRECCION DE CONTRATACIÓN'",
+        "'Hospital Militar Central' ↔ 'HOSPITAL MILITAR CENTRAL'",
+        "'SECRETARIA GENERAL Y DE GOBIERNO' ↔ 'SECRETARÍA GENERAL Y DE GOBIERNO'",
+        "'UNIDAD DE CONTRATACION' ↔ 'UNIDAD DE CONTRATACIÓN'",
+        "'JURÍDICA' ↔ 'JURIDICA'"
+      ]
+    },
+    {
+      "column": "proveedores_invitados",
+      "cardinality": 120,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4783,
+          "pct": 95.66
+        },
+        {
+          "value": "1",
+          "count": 38,
+          "pct": 0.76
+        },
+        {
+          "value": "5",
+          "count": 13,
+          "pct": 0.26
+        },
+        {
+          "value": "31",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "7",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "6",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "8",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "2",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "42",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "10",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "4",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "3",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "14",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "374",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "25",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "165",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "12",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "46",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "17",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "19",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 118,
+      "rare_values_sample": [
+        {
+          "value": "1570",
+          "count": 1
+        },
+        {
+          "value": "7206",
+          "count": 1
+        },
+        {
+          "value": "178",
+          "count": 1
+        },
+        {
+          "value": "232",
+          "count": 1
+        },
+        {
+          "value": "79",
+          "count": 1
+        },
+        {
+          "value": "1839",
+          "count": 1
+        },
+        {
+          "value": "2331",
+          "count": 1
+        },
+        {
+          "value": "1455",
+          "count": 1
+        },
+        {
+          "value": "9",
+          "count": 1
+        },
+        {
+          "value": "164",
+          "count": 1
+        },
+        {
+          "value": "580",
+          "count": 1
+        },
+        {
+          "value": "4043",
+          "count": 1
+        },
+        {
+          "value": "623",
+          "count": 1
+        },
+        {
+          "value": "764",
+          "count": 1
+        },
+        {
+          "value": "103",
+          "count": 1
+        },
+        {
+          "value": "51",
+          "count": 1
+        },
+        {
+          "value": "151",
+          "count": 1
+        },
+        {
+          "value": "16",
+          "count": 1
+        },
+        {
+          "value": "255",
+          "count": 1
+        },
+        {
+          "value": "1098",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "proveedores_con_invitacion",
+      "cardinality": 30,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4864,
+          "pct": 97.28
+        },
+        {
+          "value": "1",
+          "count": 45,
+          "pct": 0.9
+        },
+        {
+          "value": "5",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "31",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "7",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "2",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "4",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "6",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "8",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "3",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "42",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "10",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "9",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "14",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "17",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "19",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "25",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "12",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "103",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "16",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 28,
+      "rare_values_sample": [
+        {
+          "value": "25",
+          "count": 1
+        },
+        {
+          "value": "12",
+          "count": 1
+        },
+        {
+          "value": "103",
+          "count": 1
+        },
+        {
+          "value": "16",
+          "count": 1
+        },
+        {
+          "value": "166",
+          "count": 1
+        },
+        {
+          "value": "40",
+          "count": 1
+        },
+        {
+          "value": "73",
+          "count": 1
+        },
+        {
+          "value": "13",
+          "count": 1
+        },
+        {
+          "value": "248",
+          "count": 1
+        },
+        {
+          "value": "100",
+          "count": 1
+        },
+        {
+          "value": "15",
+          "count": 1
+        },
+        {
+          "value": "127",
+          "count": 1
+        },
+        {
+          "value": "36",
+          "count": 1
+        },
+        {
+          "value": "18",
+          "count": 1
+        },
+        {
+          "value": "9",
+          "count": 2
+        },
+        {
+          "value": "14",
+          "count": 2
+        },
+        {
+          "value": "17",
+          "count": 2
+        },
+        {
+          "value": "19",
+          "count": 2
+        },
+        {
+          "value": "10",
+          "count": 4
+        },
+        {
+          "value": "8",
+          "count": 5
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "visualizaciones_del",
+      "cardinality": 139,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4198,
+          "pct": 83.96
+        },
+        {
+          "value": "1",
+          "count": 56,
+          "pct": 1.12
+        },
+        {
+          "value": "3",
+          "count": 32,
+          "pct": 0.64
+        },
+        {
+          "value": "2",
+          "count": 31,
+          "pct": 0.62
+        },
+        {
+          "value": "10",
+          "count": 29,
+          "pct": 0.58
+        },
+        {
+          "value": "7",
+          "count": 29,
+          "pct": 0.58
+        },
+        {
+          "value": "9",
+          "count": 28,
+          "pct": 0.56
+        },
+        {
+          "value": "23",
+          "count": 26,
+          "pct": 0.52
+        },
+        {
+          "value": "8",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "5",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "12",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "14",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "6",
+          "count": 19,
+          "pct": 0.38
+        },
+        {
+          "value": "4",
+          "count": 19,
+          "pct": 0.38
+        },
+        {
+          "value": "13",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "15",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "24",
+          "count": 16,
+          "pct": 0.32
+        },
+        {
+          "value": "21",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "11",
+          "count": 13,
+          "pct": 0.26
+        },
+        {
+          "value": "16",
+          "count": 13,
+          "pct": 0.26
+        }
+      ],
+      "rare_values_count": 129,
+      "rare_values_sample": [
+        {
+          "value": "122",
+          "count": 1
+        },
+        {
+          "value": "41",
+          "count": 1
+        },
+        {
+          "value": "308",
+          "count": 1
+        },
+        {
+          "value": "252",
+          "count": 1
+        },
+        {
+          "value": "155",
+          "count": 1
+        },
+        {
+          "value": "89",
+          "count": 1
+        },
+        {
+          "value": "100",
+          "count": 1
+        },
+        {
+          "value": "290",
+          "count": 1
+        },
+        {
+          "value": "176",
+          "count": 1
+        },
+        {
+          "value": "123",
+          "count": 1
+        },
+        {
+          "value": "63",
+          "count": 1
+        },
+        {
+          "value": "99",
+          "count": 1
+        },
+        {
+          "value": "83",
+          "count": 1
+        },
+        {
+          "value": "114",
+          "count": 1
+        },
+        {
+          "value": "125",
+          "count": 1
+        },
+        {
+          "value": "106",
+          "count": 1
+        },
+        {
+          "value": "64",
+          "count": 1
+        },
+        {
+          "value": "68",
+          "count": 1
+        },
+        {
+          "value": "171",
+          "count": 1
+        },
+        {
+          "value": "144",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "proveedores_que_manifestaron",
+      "cardinality": 1,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 5000,
+          "pct": 100.0
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "respuestas_al_procedimiento",
+      "cardinality": 49,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4426,
+          "pct": 88.52
+        },
+        {
+          "value": "1",
+          "count": 184,
+          "pct": 3.68
+        },
+        {
+          "value": "2",
+          "count": 74,
+          "pct": 1.48
+        },
+        {
+          "value": "3",
+          "count": 45,
+          "pct": 0.9
+        },
+        {
+          "value": "4",
+          "count": 36,
+          "pct": 0.72
+        },
+        {
+          "value": "5",
+          "count": 29,
+          "pct": 0.58
+        },
+        {
+          "value": "6",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "8",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "7",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "12",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "34",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "10",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "15",
+          "count": 9,
+          "pct": 0.18
+        },
+        {
+          "value": "30",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "14",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "9",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "19",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "42",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "22",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "24",
+          "count": 5,
+          "pct": 0.1
+        }
+      ],
+      "rare_values_count": 43,
+      "rare_values_sample": [
+        {
+          "value": "51",
+          "count": 1
+        },
+        {
+          "value": "43",
+          "count": 1
+        },
+        {
+          "value": "117",
+          "count": 1
+        },
+        {
+          "value": "59",
+          "count": 1
+        },
+        {
+          "value": "185",
+          "count": 1
+        },
+        {
+          "value": "23",
+          "count": 1
+        },
+        {
+          "value": "35",
+          "count": 1
+        },
+        {
+          "value": "84",
+          "count": 1
+        },
+        {
+          "value": "53",
+          "count": 1
+        },
+        {
+          "value": "55",
+          "count": 1
+        },
+        {
+          "value": "40",
+          "count": 1
+        },
+        {
+          "value": "28",
+          "count": 2
+        },
+        {
+          "value": "39",
+          "count": 2
+        },
+        {
+          "value": "46",
+          "count": 2
+        },
+        {
+          "value": "16",
+          "count": 2
+        },
+        {
+          "value": "27",
+          "count": 2
+        },
+        {
+          "value": "20",
+          "count": 2
+        },
+        {
+          "value": "48",
+          "count": 2
+        },
+        {
+          "value": "95",
+          "count": 2
+        },
+        {
+          "value": "21",
+          "count": 2
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "respuestas_externas",
+      "cardinality": 9,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4961,
+          "pct": 99.22
+        },
+        {
+          "value": "1",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "32",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "4",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "42",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "3",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "37",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "2",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "6",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 8,
+      "rare_values_sample": [
+        {
+          "value": "37",
+          "count": 1
+        },
+        {
+          "value": "2",
+          "count": 1
+        },
+        {
+          "value": "6",
+          "count": 1
+        },
+        {
+          "value": "3",
+          "count": 3
+        },
+        {
+          "value": "42",
+          "count": 5
+        },
+        {
+          "value": "4",
+          "count": 7
+        },
+        {
+          "value": "32",
+          "count": 10
+        },
+        {
+          "value": "1",
+          "count": 11
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "conteo_de_respuestas_a_ofertas",
+      "cardinality": 13,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4978,
+          "pct": 99.56
+        },
+        {
+          "value": "11",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "3",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "1",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "18",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "64",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "5",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "44",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "4",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "29",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "10",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "2",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "34",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 12,
+      "rare_values_sample": [
+        {
+          "value": "44",
+          "count": 1
+        },
+        {
+          "value": "4",
+          "count": 1
+        },
+        {
+          "value": "29",
+          "count": 1
+        },
+        {
+          "value": "10",
+          "count": 1
+        },
+        {
+          "value": "2",
+          "count": 1
+        },
+        {
+          "value": "34",
+          "count": 1
+        },
+        {
+          "value": "18",
+          "count": 2
+        },
+        {
+          "value": "64",
+          "count": 2
+        },
+        {
+          "value": "5",
+          "count": 2
+        },
+        {
+          "value": "3",
+          "count": 3
+        },
+        {
+          "value": "1",
+          "count": 3
+        },
+        {
+          "value": "11",
+          "count": 4
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "proveedores_unicos_con",
+      "cardinality": 45,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4439,
+          "pct": 88.78
+        },
+        {
+          "value": "1",
+          "count": 179,
+          "pct": 3.58
+        },
+        {
+          "value": "2",
+          "count": 84,
+          "pct": 1.68
+        },
+        {
+          "value": "3",
+          "count": 45,
+          "pct": 0.9
+        },
+        {
+          "value": "4",
+          "count": 37,
+          "pct": 0.74
+        },
+        {
+          "value": "5",
+          "count": 31,
+          "pct": 0.62
+        },
+        {
+          "value": "6",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "8",
+          "count": 19,
+          "pct": 0.38
+        },
+        {
+          "value": "7",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "12",
+          "count": 13,
+          "pct": 0.26
+        },
+        {
+          "value": "10",
+          "count": 9,
+          "pct": 0.18
+        },
+        {
+          "value": "22",
+          "count": 9,
+          "pct": 0.18
+        },
+        {
+          "value": "30",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "15",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "9",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "13",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "18",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "31",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "11",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "17",
+          "count": 5,
+          "pct": 0.1
+        }
+      ],
+      "rare_values_count": 39,
+      "rare_values_sample": [
+        {
+          "value": "51",
+          "count": 1
+        },
+        {
+          "value": "43",
+          "count": 1
+        },
+        {
+          "value": "80",
+          "count": 1
+        },
+        {
+          "value": "46",
+          "count": 1
+        },
+        {
+          "value": "25",
+          "count": 1
+        },
+        {
+          "value": "19",
+          "count": 1
+        },
+        {
+          "value": "35",
+          "count": 1
+        },
+        {
+          "value": "41",
+          "count": 1
+        },
+        {
+          "value": "185",
+          "count": 1
+        },
+        {
+          "value": "23",
+          "count": 1
+        },
+        {
+          "value": "84",
+          "count": 1
+        },
+        {
+          "value": "53",
+          "count": 1
+        },
+        {
+          "value": "40",
+          "count": 1
+        },
+        {
+          "value": "26",
+          "count": 1
+        },
+        {
+          "value": "16",
+          "count": 2
+        },
+        {
+          "value": "27",
+          "count": 2
+        },
+        {
+          "value": "48",
+          "count": 2
+        },
+        {
+          "value": "34",
+          "count": 2
+        },
+        {
+          "value": "29",
+          "count": 2
+        },
+        {
+          "value": "28",
+          "count": 3
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "numero_de_lotes",
+      "cardinality": 52,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4798,
+          "pct": 95.96
+        },
+        {
+          "value": "2",
+          "count": 27,
+          "pct": 0.54
+        },
+        {
+          "value": "3",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "4",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "5",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "31",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "14",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "1",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "7",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "8",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "20",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "6",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "11",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "9",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "10",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "16",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "21",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "15",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "13",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "61",
+          "count": 3,
+          "pct": 0.06
+        }
+      ],
+      "rare_values_count": 50,
+      "rare_values_sample": [
+        {
+          "value": "38",
+          "count": 1
+        },
+        {
+          "value": "111",
+          "count": 1
+        },
+        {
+          "value": "80",
+          "count": 1
+        },
+        {
+          "value": "131",
+          "count": 1
+        },
+        {
+          "value": "22",
+          "count": 1
+        },
+        {
+          "value": "66",
+          "count": 1
+        },
+        {
+          "value": "69",
+          "count": 1
+        },
+        {
+          "value": "74",
+          "count": 1
+        },
+        {
+          "value": "97",
+          "count": 1
+        },
+        {
+          "value": "53",
+          "count": 1
+        },
+        {
+          "value": "23",
+          "count": 1
+        },
+        {
+          "value": "25",
+          "count": 1
+        },
+        {
+          "value": "65",
+          "count": 1
+        },
+        {
+          "value": "91",
+          "count": 1
+        },
+        {
+          "value": "188",
+          "count": 1
+        },
+        {
+          "value": "27",
+          "count": 1
+        },
+        {
+          "value": "88",
+          "count": 1
+        },
+        {
+          "value": "19",
+          "count": 1
+        },
+        {
+          "value": "64",
+          "count": 1
+        },
+        {
+          "value": "12",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "estado_del_procedimiento",
+      "cardinality": 8,
+      "top_values": [
+        {
+          "value": "Seleccionado",
+          "count": 3064,
+          "pct": 61.28
+        },
+        {
+          "value": "Publicado",
+          "count": 1491,
+          "pct": 29.82
+        },
+        {
+          "value": "Evaluación",
+          "count": 317,
+          "pct": 6.34
+        },
+        {
+          "value": "Cancelado",
+          "count": 86,
+          "pct": 1.72
+        },
+        {
+          "value": "Borrador",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "Abierto",
+          "count": 17,
+          "pct": 0.34
+        },
+        {
+          "value": "Aprobado",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "En aprobación",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 4,
+      "rare_values_sample": [
+        {
+          "value": "En aprobación",
+          "count": 1
+        },
+        {
+          "value": "Aprobado",
+          "count": 3
+        },
+        {
+          "value": "Abierto",
+          "count": 17
+        },
+        {
+          "value": "Borrador",
+          "count": 21
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "id_estado_del_procedimiento",
+      "cardinality": 5,
+      "top_values": [
+        {
+          "value": "70",
+          "count": 2989,
+          "pct": 59.78
+        },
+        {
+          "value": "50",
+          "count": 1494,
+          "pct": 29.88
+        },
+        {
+          "value": "60",
+          "count": 407,
+          "pct": 8.14
+        },
+        {
+          "value": "100",
+          "count": 67,
+          "pct": 1.34
+        },
+        {
+          "value": "0",
+          "count": 43,
+          "pct": 0.86
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "adjudicado",
+      "cardinality": 2,
+      "top_values": [
+        {
+          "value": "No",
+          "count": 4501,
+          "pct": 90.02
+        },
+        {
+          "value": "Si",
+          "count": 499,
+          "pct": 9.98
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "id_adjudicacion",
+      "cardinality": 456,
+      "top_values": [
+        {
+          "value": "No Adjudicado",
+          "count": 4501,
+          "pct": 90.02
+        },
+        {
+          "value": "CO1.AWD.2053039",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "CO1.AWD.1724754",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "CO1.AWD.2259398",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "CO1.AWD.1257717",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "CO1.AWD.1728201",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "CO1.AWD.2015409",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "CO1.AWD.7501",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "CO1.AWD.2372108",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.1958247",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.390312",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.567644",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.470231",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.313606",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.1311202",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.1979893",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.2591036",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.2260104",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.2267805",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CO1.AWD.1118624",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 455,
+      "rare_values_sample": [
+        {
+          "value": "CO1.AWD.2334549",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.616637",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2488428",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2606191",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2438731",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.803947",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2303264",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.698430",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2605305",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.317205",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2359529",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.259107",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.290811",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2332238",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.326406",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.402201",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.1855940",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.1539530",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.2540953",
+          "count": 1
+        },
+        {
+          "value": "CO1.AWD.1411645",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "codigoproveedor",
+      "cardinality": 512,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 4435,
+          "pct": 88.7
+        },
+        {
+          "value": "708259437",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "702826777",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "702784810",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "703072801",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "700326028",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "700895238",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "701012155",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "700754021",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "701895278",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "703801464",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "700284011",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "700698038",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "733231955",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "720545128",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "700827017",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "701178071",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "700584071",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "700679053",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "702408279",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 511,
+      "rare_values_sample": [
+        {
+          "value": "700636053",
+          "count": 1
+        },
+        {
+          "value": "704527936",
+          "count": 1
+        },
+        {
+          "value": "716178215",
+          "count": 1
+        },
+        {
+          "value": "703211391",
+          "count": 1
+        },
+        {
+          "value": "700269046",
+          "count": 1
+        },
+        {
+          "value": "728228719",
+          "count": 1
+        },
+        {
+          "value": "701273187",
+          "count": 1
+        },
+        {
+          "value": "717862163",
+          "count": 1
+        },
+        {
+          "value": "703754663",
+          "count": 1
+        },
+        {
+          "value": "700625122",
+          "count": 1
+        },
+        {
+          "value": "702451766",
+          "count": 1
+        },
+        {
+          "value": "704756725",
+          "count": 1
+        },
+        {
+          "value": "705201598",
+          "count": 1
+        },
+        {
+          "value": "709958029",
+          "count": 1
+        },
+        {
+          "value": "704403237",
+          "count": 1
+        },
+        {
+          "value": "728063231",
+          "count": 1
+        },
+        {
+          "value": "704095819",
+          "count": 1
+        },
+        {
+          "value": "719926925",
+          "count": 1
+        },
+        {
+          "value": "702809260",
+          "count": 1
+        },
+        {
+          "value": "714241254",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "departamento_proveedor",
+      "cardinality": 29,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 4644,
+          "pct": 92.88
+        },
+        {
+          "value": "Distrito Capital de Bogotá",
+          "count": 125,
+          "pct": 2.5
+        },
+        {
+          "value": "Antioquia",
+          "count": 32,
+          "pct": 0.64
+        },
+        {
+          "value": "Valle del Cauca",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "Cundinamarca",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "Boyacá",
+          "count": 14,
+          "pct": 0.28
+        },
+        {
+          "value": "Cauca",
+          "count": 13,
+          "pct": 0.26
+        },
+        {
+          "value": "Nariño",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "Atlántico",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "Santander",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Caldas",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Magdalena",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "Tolima",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "Norte de Santander",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Bolívar",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "Córdoba",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "Huila",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "Putumayo",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Quindío",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Caquetá",
+          "count": 4,
+          "pct": 0.08
+        }
+      ],
+      "rare_values_count": 26,
+      "rare_values_sample": [
+        {
+          "value": "Guaviare",
+          "count": 1
+        },
+        {
+          "value": "Arauca",
+          "count": 1
+        },
+        {
+          "value": "Chocó",
+          "count": 3
+        },
+        {
+          "value": "Sucre",
+          "count": 3
+        },
+        {
+          "value": "Casanare",
+          "count": 3
+        },
+        {
+          "value": "La Guajira",
+          "count": 3
+        },
+        {
+          "value": "Risaralda",
+          "count": 3
+        },
+        {
+          "value": "Caquetá",
+          "count": 4
+        },
+        {
+          "value": "Cesar",
+          "count": 4
+        },
+        {
+          "value": "Meta",
+          "count": 4
+        },
+        {
+          "value": "Putumayo",
+          "count": 5
+        },
+        {
+          "value": "Quindío",
+          "count": 5
+        },
+        {
+          "value": "Bolívar",
+          "count": 6
+        },
+        {
+          "value": "Córdoba",
+          "count": 6
+        },
+        {
+          "value": "Huila",
+          "count": 6
+        },
+        {
+          "value": "Norte de Santander",
+          "count": 7
+        },
+        {
+          "value": "Tolima",
+          "count": 8
+        },
+        {
+          "value": "Magdalena",
+          "count": 10
+        },
+        {
+          "value": "Santander",
+          "count": 11
+        },
+        {
+          "value": "Caldas",
+          "count": 11
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "ciudad_proveedor",
+      "cardinality": 98,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 4712,
+          "pct": 94.24
+        },
+        {
+          "value": "Bogotá",
+          "count": 68,
+          "pct": 1.36
+        },
+        {
+          "value": "Medellín",
+          "count": 18,
+          "pct": 0.36
+        },
+        {
+          "value": "Cali",
+          "count": 16,
+          "pct": 0.32
+        },
+        {
+          "value": "Pasto",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "Barranquilla",
+          "count": 12,
+          "pct": 0.24
+        },
+        {
+          "value": "Popayán",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "Bucaramanga",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "Manizales",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "Tunja",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "Armenia",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Cartagena",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Santa Marta",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Cúcuta",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Neiva",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Villavicencio",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Sincelejo",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Valledupar",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Ibagué",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Florencia",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 96,
+      "rare_values_sample": [
+        {
+          "value": "Bolívar",
+          "count": 1
+        },
+        {
+          "value": "Simití",
+          "count": 1
+        },
+        {
+          "value": "Socorro",
+          "count": 1
+        },
+        {
+          "value": "Palmira",
+          "count": 1
+        },
+        {
+          "value": "Villagarzón",
+          "count": 1
+        },
+        {
+          "value": "Yumbo",
+          "count": 1
+        },
+        {
+          "value": "Manzanares",
+          "count": 1
+        },
+        {
+          "value": "Santa Rosa De Osos",
+          "count": 1
+        },
+        {
+          "value": "Sativanorte",
+          "count": 1
+        },
+        {
+          "value": "Mallama",
+          "count": 1
+        },
+        {
+          "value": "Moniquirá",
+          "count": 1
+        },
+        {
+          "value": "Malambo",
+          "count": 1
+        },
+        {
+          "value": "Villamaría",
+          "count": 1
+        },
+        {
+          "value": "Orito",
+          "count": 1
+        },
+        {
+          "value": "Colón",
+          "count": 1
+        },
+        {
+          "value": "Chita",
+          "count": 1
+        },
+        {
+          "value": "Pitalito",
+          "count": 1
+        },
+        {
+          "value": "Puerto Boyacá",
+          "count": 1
+        },
+        {
+          "value": "Sardinata",
+          "count": 1
+        },
+        {
+          "value": "Sevilla",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "valor_total_adjudicacion",
+      "cardinality": 441,
+      "top_values": [
+        {
+          "value": "0",
+          "count": 4503,
+          "pct": 90.06
+        },
+        {
+          "value": "206010800",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "30000000",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "15000000",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "402601759",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "25068000",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "26209500",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "40000000",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "19879585",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "1634865104",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "4000000",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "36400000",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "8000000",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "25000000",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "28000000",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "1277180442",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "45000000",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "10000000",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "95000000",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "75000000",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 440,
+      "rare_values_sample": [
+        {
+          "value": "37842000",
+          "count": 1
+        },
+        {
+          "value": "1217527123",
+          "count": 1
+        },
+        {
+          "value": "305644297",
+          "count": 1
+        },
+        {
+          "value": "7651272",
+          "count": 1
+        },
+        {
+          "value": "82076690",
+          "count": 1
+        },
+        {
+          "value": "3422164000",
+          "count": 1
+        },
+        {
+          "value": "9080000",
+          "count": 1
+        },
+        {
+          "value": "11312665",
+          "count": 1
+        },
+        {
+          "value": "53528750",
+          "count": 1
+        },
+        {
+          "value": "1005706033",
+          "count": 1
+        },
+        {
+          "value": "39857999",
+          "count": 1
+        },
+        {
+          "value": "36450000",
+          "count": 1
+        },
+        {
+          "value": "1800000",
+          "count": 1
+        },
+        {
+          "value": "16080000",
+          "count": 1
+        },
+        {
+          "value": "1751187871",
+          "count": 1
+        },
+        {
+          "value": "1720000",
+          "count": 1
+        },
+        {
+          "value": "67293246",
+          "count": 1
+        },
+        {
+          "value": "200777500",
+          "count": 1
+        },
+        {
+          "value": "31468000",
+          "count": 1
+        },
+        {
+          "value": "612875675",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "nombre_del_adjudicador",
+      "cardinality": 427,
+      "top_values": [
+        {
+          "value": "No Adjudicado",
+          "count": 4501,
+          "pct": 90.02
+        },
+        {
+          "value": "JOHANNA ELVIRA SANTOS RINCON",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "CAMILO ARTURO SALAMANCA OLAVE",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "Adriana Marisol Muñoz Rebolledo",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "BLANCA ROCIO AGUDELO CRUZ",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Ivan Dario Pachon Barreto",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "CRISTIAN DAVID MEDINA RAMIREZ",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "MONICA GONZALEZ SALAZAR",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Monica Cecilia Siachica Palacios",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "ANDREA PATINO PINILLA",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Sandra Zamora",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Juan David Cardenas Cabeza",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "DUNIA SEMMIR MONTANEZ JIMENEZ",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Angela Rocio Rodriguez Rodriguez",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "FERMIN ROMERO ESQUIVEL",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "ANA MARIA OSPINO ESCOBAR",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "MARIA ISABEL ROJAS VASQUEZ",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "JOSE IVAN SUAREZ",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "OSCAR LEONARDO ALVAREZ MENESES",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "Celina Carmona",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 426,
+      "rare_values_sample": [
+        {
+          "value": "MANUEL ARTURO RODRIGUEZ VASQUEZ",
+          "count": 1
+        },
+        {
+          "value": "JORGE ALONSO ORTEGA ROJAS",
+          "count": 1
+        },
+        {
+          "value": "YUDY GONZALEZ BARBOSA",
+          "count": 1
+        },
+        {
+          "value": "JUAN SEBASTIAN CASTILLO RINCON",
+          "count": 1
+        },
+        {
+          "value": "ALY NATHALIE GOMEZ FIGUEROA",
+          "count": 1
+        },
+        {
+          "value": "SANDRA CAROLINA RODRIGUEZ SUAREZ",
+          "count": 1
+        },
+        {
+          "value": "YUDY ANDREA RODRÍGUEZ GARCÍA",
+          "count": 1
+        },
+        {
+          "value": "ICBF REGIONAL GUAINIA",
+          "count": 1
+        },
+        {
+          "value": "JUAN CARLOS ACEVEDO ALZATE",
+          "count": 1
+        },
+        {
+          "value": "Jaime Enrique Gonzalez Gonzalez",
+          "count": 1
+        },
+        {
+          "value": "HANSEL ACEVEDO AGREDA",
+          "count": 1
+        },
+        {
+          "value": "DIANA ASTRID TORRES DAZA",
+          "count": 1
+        },
+        {
+          "value": "PEDRO GUILLERMO ROA PINZON",
+          "count": 1
+        },
+        {
+          "value": "Jessica Alexandra Rosales Gamboa",
+          "count": 1
+        },
+        {
+          "value": "Pedro Juan Lemus Navarro",
+          "count": 1
+        },
+        {
+          "value": "ROSA EDITH PARRA LEÓN",
+          "count": 1
+        },
+        {
+          "value": "ZAIRA MILENA MENDOZA CACERES",
+          "count": 1
+        },
+        {
+          "value": "JOSE LEANDRO CHAVARRO CHICUE",
+          "count": 1
+        },
+        {
+          "value": "WILLYAM SANCHEZ TORRES",
+          "count": 1
+        },
+        {
+          "value": "JANEISY KATINA RIASCOS PALACIOS",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": [
+        "'Katherine Marrugo Saldarriaga' ↔ 'KATHERINE MARRUGO SALDARRIAGA'"
+      ]
+    },
+    {
+      "column": "nombre_del_proveedor",
+      "cardinality": 512,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 4435,
+          "pct": 88.7
+        },
+        {
+          "value": "JJA PRODUCCIONES SAS",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "NVP LAB",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "VITAL TECNOLOGIA MEDICA - VITAL LIMITADA",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "EQUIMED LTDA",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "PINZUAR SAS",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "CASA CIENTIFICA BLANCO Y COMPAÑIA SAS",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "LABORATORIOS GOTHAPLAST",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Avántika Colombia S.A.S",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "SMITH & NEPHEW",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "ORGANIZACION TERPEL S.A.",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CONSORCIO MNF",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "GP KANGURO SAS",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "COMERCIALIZADORA Y DISTRIBUIDORA TORRES S.A.S",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "M&D MEDICAL DEVICES S.A.S",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "GRAN FERRETERIA INDUSTRIAL SAS",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "CAJA DE COMPENSACION FAMILIAR COMPENSAR",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "ANNAR DIAGNOSTICA IMPORT S.A.S.",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 511,
+      "rare_values_sample": [
+        {
+          "value": "Gestión de Seguridad Electrónica S.A.",
+          "count": 1
+        },
+        {
+          "value": "COOPERATIVA DE TRABAJO ASOCIADO SIGLO XXI",
+          "count": 1
+        },
+        {
+          "value": "CONSTRUOBRAS ISAVAL S.A.S",
+          "count": 1
+        },
+        {
+          "value": "IMEDSUR SAS",
+          "count": 1
+        },
+        {
+          "value": "Industrias Alimentos y Catering SAS - Catalinsa SAS",
+          "count": 1
+        },
+        {
+          "value": "JAIRO ROLON GELVEZ",
+          "count": 1
+        },
+        {
+          "value": "FASTER FUEL SAS",
+          "count": 1
+        },
+        {
+          "value": "SOLUCIONES D&R SAS",
+          "count": 1
+        },
+        {
+          "value": "BIT512 SOLUCIONES TI S.A.S",
+          "count": 1
+        },
+        {
+          "value": "EDITORIAL LA UNIDAD S.A. EN EJECUCION DEL ACUERDO DE REESTRUCTURACION",
+          "count": 1
+        },
+        {
+          "value": "ADRIANA MARCELA VARGAS TORRES",
+          "count": 1
+        },
+        {
+          "value": "CONSOCIO TRIANGULO DEL TOLIMA FASE I Y II DE 2018",
+          "count": 1
+        },
+        {
+          "value": "MD MUEBLES DINASTIA",
+          "count": 1
+        },
+        {
+          "value": "GRUPO CANABAL S.A.S.",
+          "count": 1
+        },
+        {
+          "value": "SERVICIOS INTEGRALES DE REHABILITACION EN BOYACA LIMITADA",
+          "count": 1
+        },
+        {
+          "value": "JUAN MANUEL LATORRE CARVAJAL",
+          "count": 1
+        },
+        {
+          "value": "DILVAR JULIAN MORALES ZEA-VITAE CONSULTORIA",
+          "count": 1
+        },
+        {
+          "value": "MONART ZOMAC SAS",
+          "count": 1
+        },
+        {
+          "value": "MACROINDUSTRIA SAS",
+          "count": 1
+        },
+        {
+          "value": "LABORATORIO QTEST S.A.S",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "nit_del_proveedor_adjudicado",
+      "cardinality": 196,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 4772,
+          "pct": 95.44
+        },
+        {
+          "value": "901235624",
+          "count": 8,
+          "pct": 0.16
+        },
+        {
+          "value": "900730558",
+          "count": 6,
+          "pct": 0.12
+        },
+        {
+          "value": "860524654",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "860502528",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "830061856",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "890101977",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "900124455",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "899999063",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "830053126",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "900468666",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "830025281",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "901438733",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "901384593",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "900587343",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "860053274",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "830070192",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "800077635",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "817002635",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "900363690",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 195,
+      "rare_values_sample": [
+        {
+          "value": "817002635",
+          "count": 1
+        },
+        {
+          "value": "900363690",
+          "count": 1
+        },
+        {
+          "value": "900185158",
+          "count": 1
+        },
+        {
+          "value": "900976953",
+          "count": 1
+        },
+        {
+          "value": "900629649",
+          "count": 1
+        },
+        {
+          "value": "860516806",
+          "count": 1
+        },
+        {
+          "value": "830121654",
+          "count": 1
+        },
+        {
+          "value": "800226784",
+          "count": 1
+        },
+        {
+          "value": "800198467",
+          "count": 1
+        },
+        {
+          "value": "8909000825",
+          "count": 1
+        },
+        {
+          "value": "901900077",
+          "count": 1
+        },
+        {
+          "value": "900105979",
+          "count": 1
+        },
+        {
+          "value": "828002423",
+          "count": 1
+        },
+        {
+          "value": "811009178",
+          "count": 1
+        },
+        {
+          "value": "823003799",
+          "count": 1
+        },
+        {
+          "value": "805019723",
+          "count": 1
+        },
+        {
+          "value": "860047163",
+          "count": 1
+        },
+        {
+          "value": "800175839",
+          "count": 1
+        },
+        {
+          "value": "811037658",
+          "count": 1
+        },
+        {
+          "value": "901450468",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "codigo_principal_de_categoria",
+      "cardinality": 1071,
+      "top_values": [
+        {
+          "value": "V1.80111600",
+          "count": 1301,
+          "pct": 26.02
+        },
+        {
+          "value": "V1.80111701",
+          "count": 277,
+          "pct": 5.54
+        },
+        {
+          "value": "V1.80111620",
+          "count": 184,
+          "pct": 3.68
+        },
+        {
+          "value": "V1.80111500",
+          "count": 164,
+          "pct": 3.28
+        },
+        {
+          "value": "V1.85101600",
+          "count": 141,
+          "pct": 2.82
+        },
+        {
+          "value": "V1.85101601",
+          "count": 83,
+          "pct": 1.66
+        },
+        {
+          "value": "V1.80111601",
+          "count": 81,
+          "pct": 1.62
+        },
+        {
+          "value": "V1.80161500",
+          "count": 79,
+          "pct": 1.58
+        },
+        {
+          "value": "V1.80111501",
+          "count": 74,
+          "pct": 1.48
+        },
+        {
+          "value": "UNSPECIFIED",
+          "count": 52,
+          "pct": 1.04
+        },
+        {
+          "value": "V1.80101600",
+          "count": 39,
+          "pct": 0.78
+        },
+        {
+          "value": "V1.80111700",
+          "count": 35,
+          "pct": 0.7
+        },
+        {
+          "value": "V1.80101500",
+          "count": 33,
+          "pct": 0.66
+        },
+        {
+          "value": "V1.81101500",
+          "count": 31,
+          "pct": 0.62
+        },
+        {
+          "value": "V1.80131500",
+          "count": 28,
+          "pct": 0.56
+        },
+        {
+          "value": "V1.85101604",
+          "count": 28,
+          "pct": 0.56
+        },
+        {
+          "value": "V1.85121600",
+          "count": 27,
+          "pct": 0.54
+        },
+        {
+          "value": "V1.72102900",
+          "count": 26,
+          "pct": 0.52
+        },
+        {
+          "value": "V1.93141500",
+          "count": 26,
+          "pct": 0.52
+        },
+        {
+          "value": "V1.80161504",
+          "count": 24,
+          "pct": 0.48
+        }
+      ],
+      "rare_values_count": 1052,
+      "rare_values_sample": [
+        {
+          "value": "V1.43232110",
+          "count": 1
+        },
+        {
+          "value": "V1.49201600",
+          "count": 1
+        },
+        {
+          "value": "V1.72141505",
+          "count": 1
+        },
+        {
+          "value": "V1.47132100",
+          "count": 1
+        },
+        {
+          "value": "V1.85121613",
+          "count": 1
+        },
+        {
+          "value": "V1.80111609",
+          "count": 1
+        },
+        {
+          "value": "V1.14101500",
+          "count": 1
+        },
+        {
+          "value": "V1.42191810",
+          "count": 1
+        },
+        {
+          "value": "V1.30151514",
+          "count": 1
+        },
+        {
+          "value": "V1.77101806",
+          "count": 1
+        },
+        {
+          "value": "V1.72121500",
+          "count": 1
+        },
+        {
+          "value": "V1.46171619",
+          "count": 1
+        },
+        {
+          "value": "V1.23271400",
+          "count": 1
+        },
+        {
+          "value": "V1.42121510",
+          "count": 1
+        },
+        {
+          "value": "V1.40151600",
+          "count": 1
+        },
+        {
+          "value": "V1.95121800",
+          "count": 1
+        },
+        {
+          "value": "V1.30171500",
+          "count": 1
+        },
+        {
+          "value": "V1.71151000",
+          "count": 1
+        },
+        {
+          "value": "V1.82131604",
+          "count": 1
+        },
+        {
+          "value": "V1.24111500",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "estado_de_apertura_del_proceso",
+      "cardinality": 2,
+      "top_values": [
+        {
+          "value": "Abierto",
+          "count": 4349,
+          "pct": 86.98
+        },
+        {
+          "value": "Cerrado",
+          "count": 651,
+          "pct": 13.02
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "tipo_de_contrato",
+      "cardinality": 19,
+      "top_values": [
+        {
+          "value": "Prestación de servicios",
+          "count": 3224,
+          "pct": 64.48
+        },
+        {
+          "value": "Decreto 092 de 2017",
+          "count": 710,
+          "pct": 14.2
+        },
+        {
+          "value": "Suministros",
+          "count": 415,
+          "pct": 8.3
+        },
+        {
+          "value": "Otro",
+          "count": 191,
+          "pct": 3.82
+        },
+        {
+          "value": "Compraventa",
+          "count": 166,
+          "pct": 3.32
+        },
+        {
+          "value": "Obra",
+          "count": 88,
+          "pct": 1.76
+        },
+        {
+          "value": "No",
+          "count": 52,
+          "pct": 1.04
+        },
+        {
+          "value": "No Especificado",
+          "count": 38,
+          "pct": 0.76
+        },
+        {
+          "value": "Arrendamiento de inmuebles",
+          "count": 30,
+          "pct": 0.6
+        },
+        {
+          "value": "Consultoría",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "Seguros",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "Comodato",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Arrendamiento de muebles",
+          "count": 10,
+          "pct": 0.2
+        },
+        {
+          "value": "Interventoría",
+          "count": 9,
+          "pct": 0.18
+        },
+        {
+          "value": "Acuerdo Marco de Precios",
+          "count": 7,
+          "pct": 0.14
+        },
+        {
+          "value": "Servicios financieros",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "Operaciones de Crédito Público",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Venta muebles",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "Asociación Público Privada",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 10,
+      "rare_values_sample": [
+        {
+          "value": "Venta muebles",
+          "count": 1
+        },
+        {
+          "value": "Asociación Público Privada",
+          "count": 1
+        },
+        {
+          "value": "Operaciones de Crédito Público",
+          "count": 3
+        },
+        {
+          "value": "Servicios financieros",
+          "count": 4
+        },
+        {
+          "value": "Acuerdo Marco de Precios",
+          "count": 7
+        },
+        {
+          "value": "Interventoría",
+          "count": 9
+        },
+        {
+          "value": "Arrendamiento de muebles",
+          "count": 10
+        },
+        {
+          "value": "Comodato",
+          "count": 11
+        },
+        {
+          "value": "Consultoría",
+          "count": 20
+        },
+        {
+          "value": "Seguros",
+          "count": 20
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "subtipo_de_contrato",
+      "cardinality": 1,
+      "top_values": [
+        {
+          "value": "No Definido",
+          "count": 5000,
+          "pct": 100.0
+        }
+      ],
+      "rare_values_count": 0,
+      "rare_values_sample": [],
+      "ortho_suspects": []
+    },
+    {
+      "column": "categorias_adicionales",
+      "cardinality": 321,
+      "top_values": [
+        {
+          "value": "No definido",
+          "count": 4645,
+          "pct": 92.9
+        },
+        {
+          "value": "V180111701",
+          "count": 5,
+          "pct": 0.1
+        },
+        {
+          "value": "V170141701, V170141702, V170141703, V170141704, V170141705, V170141706, V170141707, V170141708, V170141709, V170141710, V193141907, V193141909",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "V141116100, V181141500",
+          "count": 4,
+          "pct": 0.08
+        },
+        {
+          "value": "V180111600, V180111700",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "V180161500",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "V173151900, V182121500",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "V190101501",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111600",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111600, V180111620",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V112161500, V141106200, V141116100",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111501",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V184131600",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V172103300",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V115101504",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V110101516, V110121500, V110121601, V110121702, V110122100, V110151500, V110151517, V110151518, V110151520, V110151600, V110161503, V110171800, V110191500, V110191705, V111101500, V111111600, V111111700, V111111800, V111151700, V111162114, V112141503, V112161702, V112161805, V112161913, V112162201, V112164501, V112171504, V112352106, V112352204, V112352211, V113111016, V113111220, V121101800, V123151514, V123151703, V124111502, V124112502, V124121503, V124121807, V124122002, V126121616, V1271115",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111500, V180111700",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111604",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111504, V180111600",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "V180111500, V180111600",
+          "count": 2,
+          "pct": 0.04
+        }
+      ],
+      "rare_values_count": 320,
+      "rare_values_sample": [
+        {
+          "value": "V172101500, V172103300, V172141000, V195111600",
+          "count": 1
+        },
+        {
+          "value": "V155101519",
+          "count": 1
+        },
+        {
+          "value": "V147131600, V147131700, V150201700, V180141700",
+          "count": 1
+        },
+        {
+          "value": "V190101800",
+          "count": 1
+        },
+        {
+          "value": "V194121500",
+          "count": 1
+        },
+        {
+          "value": "V180101500, V180101509, V180101600",
+          "count": 1
+        },
+        {
+          "value": "V180101500, V193141500, V193142000, V193142100",
+          "count": 1
+        },
+        {
+          "value": "V141104000",
+          "count": 1
+        },
+        {
+          "value": "V155101500, V182101504",
+          "count": 1
+        },
+        {
+          "value": "V146181500, V146181700",
+          "count": 1
+        },
+        {
+          "value": "V170171700, V170171800, V172141100, V181101600, V181101700",
+          "count": 1
+        },
+        {
+          "value": "V141111900, V141116000, V142132200, V142142700, V142142800, V142143100, V142143300, V142143500, V142171700, V142181600, V142182000, V142203400, V142221500, V142222306, V142231600, V142241500, V142271700, V142271900, V142272000, V142272200, V142272500, V142281500, V142281800, V142291600, V142291700, V142291800, V142293400, V142293900, V142294200, V142294500, V142294700, V142294900, V142295100, V142295300, V142295450, V142295500, V142295800, V142295900, V142296000, V142296100, V142311900, V1423119",
+          "count": 1
+        },
+        {
+          "value": "V141104200",
+          "count": 1
+        },
+        {
+          "value": "V123232001, V123242120, V127111503, V127111516, V127111534, V127111602, V127111908, V127112805, V156111907, V172103102, V173152101, V173152106, V173152108",
+          "count": 1
+        },
+        {
+          "value": "V185121608",
+          "count": 1
+        },
+        {
+          "value": "V147131500, V147131700, V147131800",
+          "count": 1
+        },
+        {
+          "value": "V123101500, V140101701, V140151600",
+          "count": 1
+        },
+        {
+          "value": "V183121701",
+          "count": 1
+        },
+        {
+          "value": "V149221510, V150192100, V150192501, V153101600, V153103000, V155101520, V180111500, V181141600, V181161801, V182131500, V182131604, V182141601, V185122102, V186101707, V186111600, V190101602, V190111601, V190111602, V190111603, V193131700, V193131704, V193141501",
+          "count": 1
+        },
+        {
+          "value": "V110122100, V110131600, V111162100, V121101900, V124111800, V140101800, V140171500, V140171700, V140172600, V140172800, V151102500, V151102600, V151201600",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "codigo_entidad",
+      "cardinality": 1848,
+      "top_values": [
+        {
+          "value": "700698038",
+          "count": 67,
+          "pct": 1.34
+        },
+        {
+          "value": "702271321",
+          "count": 53,
+          "pct": 1.06
+        },
+        {
+          "value": "702066010",
+          "count": 41,
+          "pct": 0.82
+        },
+        {
+          "value": "703000075",
+          "count": 33,
+          "pct": 0.66
+        },
+        {
+          "value": "700663107",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "702523150",
+          "count": 25,
+          "pct": 0.5
+        },
+        {
+          "value": "702769076",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "702729500",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "703038141",
+          "count": 24,
+          "pct": 0.48
+        },
+        {
+          "value": "718046428",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "701515082",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "700637051",
+          "count": 23,
+          "pct": 0.46
+        },
+        {
+          "value": "700676059",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "701321135",
+          "count": 22,
+          "pct": 0.44
+        },
+        {
+          "value": "702192410",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "701715203",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "703301051",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "703949024",
+          "count": 21,
+          "pct": 0.42
+        },
+        {
+          "value": "700447030",
+          "count": 20,
+          "pct": 0.4
+        },
+        {
+          "value": "700774011",
+          "count": 19,
+          "pct": 0.38
+        }
+      ],
+      "rare_values_count": 1842,
+      "rare_values_sample": [
+        {
+          "value": "703916536",
+          "count": 1
+        },
+        {
+          "value": "712452853",
+          "count": 1
+        },
+        {
+          "value": "700740038",
+          "count": 1
+        },
+        {
+          "value": "706106986",
+          "count": 1
+        },
+        {
+          "value": "704193986",
+          "count": 1
+        },
+        {
+          "value": "712160035",
+          "count": 1
+        },
+        {
+          "value": "701552135",
+          "count": 1
+        },
+        {
+          "value": "704329150",
+          "count": 1
+        },
+        {
+          "value": "718990880",
+          "count": 1
+        },
+        {
+          "value": "700551039",
+          "count": 1
+        },
+        {
+          "value": "703821967",
+          "count": 1
+        },
+        {
+          "value": "706159043",
+          "count": 1
+        },
+        {
+          "value": "718218415",
+          "count": 1
+        },
+        {
+          "value": "705708501",
+          "count": 1
+        },
+        {
+          "value": "718665748",
+          "count": 1
+        },
+        {
+          "value": "710828278",
+          "count": 1
+        },
+        {
+          "value": "719184087",
+          "count": 1
+        },
+        {
+          "value": "704180900",
+          "count": 1
+        },
+        {
+          "value": "701855249",
+          "count": 1
+        },
+        {
+          "value": "704573468",
+          "count": 1
+        }
+      ],
+      "ortho_suspects": []
+    },
+    {
+      "column": "estado_resumen",
+      "cardinality": 12,
+      "top_values": [
+        {
+          "value": "Presentación de oferta",
+          "count": 3934,
+          "pct": 78.68
+        },
+        {
+          "value": "Adjudicado",
+          "count": 446,
+          "pct": 8.92
+        },
+        {
+          "value": "Fase de ofertas",
+          "count": 425,
+          "pct": 8.5
+        },
+        {
+          "value": "Presentación de observaciones",
+          "count": 88,
+          "pct": 1.76
+        },
+        {
+          "value": "Manifestación de interés (Menor Cuantía)",
+          "count": 43,
+          "pct": 0.86
+        },
+        {
+          "value": "No Definido",
+          "count": 43,
+          "pct": 0.86
+        },
+        {
+          "value": "Clarification submission",
+          "count": 11,
+          "pct": 0.22
+        },
+        {
+          "value": "Selección de ofertas (borrador)",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Estimate Phase",
+          "count": 3,
+          "pct": 0.06
+        },
+        {
+          "value": "Fase de Selección (Presentación de ofertas)",
+          "count": 2,
+          "pct": 0.04
+        },
+        {
+          "value": "Proceso de ofertas",
+          "count": 1,
+          "pct": 0.02
+        },
+        {
+          "value": "Pré-Calificación de competidores",
+          "count": 1,
+          "pct": 0.02
+        }
+      ],
+      "rare_values_count": 6,
+      "rare_values_sample": [
+        {
+          "value": "Proceso de ofertas",
+          "count": 1
+        },
+        {
+          "value": "Pré-Calificación de competidores",
+          "count": 1
+        },
+        {
+          "value": "Fase de Selección (Presentación de ofertas)",
+          "count": 2
+        },
+        {
+          "value": "Selección de ofertas (borrador)",
+          "count": 3
+        },
+        {
+          "value": "Estimate Phase",
+          "count": 3
+        },
+        {
+          "value": "Clarification submission",
+          "count": 11
+        }
+      ],
+      "ortho_suspects": []
+    }
+  ]
+}

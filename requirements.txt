@@ -1,0 +1,14 @@
+# LicitApta — Milestone 1 (ingesta, validación de esquema, diccionario, Parquet)
+# Reproducibilidad: la fuente de verdad de dependencias es pyproject.toml.
+# Este archivo lista versiones mínimas para instalación rápida sin build editable:
+#     pip install -r requirements.txt
+#
+# Para desarrollo instala también las extras de test/lint:
+#     pip install -e ".[dev]"
+
+requests>=2.31
+tenacity>=8.2
+pandas>=2.1
+pyarrow>=14.0
+PyYAML>=6.0
+python-dotenv>=1.0

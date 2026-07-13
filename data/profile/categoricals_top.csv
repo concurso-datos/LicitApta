@@ -1,0 +1,610 @@
+column,value,count,pct,cardinality
+entidad,UNIVERSIDAD NACIONAL DE COLOMBIA,67,1.34,1847
+entidad,(Secretaría Distrital de Integración Social),53,1.06,1847
+entidad,AGENCIA NACIONAL DE TIERRAS - ANT,41,0.82,1847
+entidad,INSTITUCIÓN UNIVERSITARIA ITM,33,0.66,1847
+entidad,IGAC Sede Central *,25,0.5,1847
+entidad,INSTITUTO COLOMBIANO AGROPECUARIO - ICA,25,0.5,1847
+entidad,SUBRED INTEGRADA DE SERVICIO DE SALUD CENTRO ORIENTE E.S.E 1,24,0.48,1847
+entidad,SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL),24,0.48,1847
+entidad,ALCALDÍA DE POPAYÁN,24,0.48,1847
+entidad,LA CORPORACION COLOMBIANA DE INVESTIGACION AGROPECUARIA - AGROSAVIA,23,0.46,1847
+entidad,DEPARTAMENTO DE SANTANDER,23,0.46,1847
+entidad,MINSALUD,23,0.46,1847
+entidad,INVIAS,22,0.44,1847
+entidad,SECRETARIA DE EDUCACION DEL DISTRITO,22,0.44,1847
+entidad,GOBIERNO DEPARTAMENTAL,21,0.42,1847
+entidad,"INSTITUTO DEL DEPORTE, LA EDUCACIÓN FÍSICA Y LA RECREACIÒN DEL VALLE DEL CAUCA (INDERVALLE)",21,0.42,1847
+entidad,ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS,21,0.42,1847
+entidad,ESE HOSPITAL MANUEL URIBE ANGEL,21,0.42,1847
+entidad,UNIDAD ADMINISTRATIVA ESPECIAL DE GESTION DE RESTITUCION DE TIERRAS DESPOJADAS**,20,0.4,1847
+entidad,INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN,19,0.38,1847
+departamento_entidad,Distrito Capital de Bogotá,1434,28.68,34
+departamento_entidad,Antioquia,543,10.86,34
+departamento_entidad,Valle del Cauca,350,7.0,34
+departamento_entidad,No Definido,333,6.66,34
+departamento_entidad,Santander,229,4.58,34
+departamento_entidad,Cundinamarca,227,4.54,34
+departamento_entidad,Nariño,144,2.88,34
+departamento_entidad,Bolívar,136,2.72,34
+departamento_entidad,Tolima,128,2.56,34
+departamento_entidad,Boyacá,126,2.52,34
+departamento_entidad,Magdalena,122,2.44,34
+departamento_entidad,Norte de Santander,114,2.28,34
+departamento_entidad,Huila,106,2.12,34
+departamento_entidad,Caldas,104,2.08,34
+departamento_entidad,Atlántico,101,2.02,34
+departamento_entidad,Meta,93,1.86,34
+departamento_entidad,Risaralda,91,1.82,34
+departamento_entidad,Cauca,85,1.7,34
+departamento_entidad,Quindío,78,1.56,34
+departamento_entidad,Casanare,63,1.26,34
+ciudad_entidad,No Definido,1247,24.94,500
+ciudad_entidad,Bogotá,862,17.24,500
+ciudad_entidad,Medellín,232,4.64,500
+ciudad_entidad,Cali,222,4.44,500
+ciudad_entidad,Bucaramanga,113,2.26,500
+ciudad_entidad,Cartagena,81,1.62,500
+ciudad_entidad,Cúcuta,76,1.52,500
+ciudad_entidad,Popayán,61,1.22,500
+ciudad_entidad,Armenia,60,1.2,500
+ciudad_entidad,Villavicencio,60,1.2,500
+ciudad_entidad,Pereira,60,1.2,500
+ciudad_entidad,Pasto,54,1.08,500
+ciudad_entidad,Barranquilla,50,1.0,500
+ciudad_entidad,Neiva,49,0.98,500
+ciudad_entidad,Tunja,48,0.96,500
+ciudad_entidad,Santa Marta,47,0.94,500
+ciudad_entidad,Yopal,40,0.8,500
+ciudad_entidad,Ibagué,39,0.78,500
+ciudad_entidad,Manizales,36,0.72,500
+ciudad_entidad,Sincelejo,30,0.6,500
+ordenentidad,Territorial,3221,64.42,3
+ordenentidad,Nacional,1705,34.1,3
+ordenentidad,Corporación Autónoma,74,1.48,3
+codigo_pci,Centralizada,4161,83.22,2
+codigo_pci,Descentralizada,839,16.78,2
+ppi,700698038,67,1.34,1848
+ppi,702271321,53,1.06,1848
+ppi,702066010,41,0.82,1848
+ppi,703000075,33,0.66,1848
+ppi,700663107,25,0.5,1848
+ppi,702523150,25,0.5,1848
+ppi,702769076,24,0.48,1848
+ppi,702729500,24,0.48,1848
+ppi,703038141,24,0.48,1848
+ppi,718046428,23,0.46,1848
+ppi,701515082,23,0.46,1848
+ppi,700637051,23,0.46,1848
+ppi,700676059,22,0.44,1848
+ppi,701321135,22,0.44,1848
+ppi,702192410,21,0.42,1848
+ppi,701715203,21,0.42,1848
+ppi,703301051,21,0.42,1848
+ppi,703949024,21,0.42,1848
+ppi,700447030,20,0.4,1848
+ppi,700774011,19,0.38,1848
+fase,Presentación de oferta,4351,87.02,11
+fase,Fase de ofertas,441,8.82,11
+fase,Presentación de observaciones,88,1.76,11
+fase,Manifestación de interés (Menor Cuantía),43,0.86,11
+fase,<NULL>,43,0.86,11
+fase,Fase de Selección (Presentación de ofertas),14,0.28,11
+fase,Clarification submission,11,0.22,11
+fase,Selección de ofertas (borrador),3,0.06,11
+fase,Estimate Phase,3,0.06,11
+fase,Proceso de ofertas,2,0.04,11
+fase,Pré-Calificación de competidores,1,0.02,11
+modalidad_de_contratacion,Contratación directa,2246,44.92,15
+modalidad_de_contratacion,Contratación régimen especial,1939,38.78,15
+modalidad_de_contratacion,Mínima cuantía,240,4.8,15
+modalidad_de_contratacion,Selección Abreviada de Menor Cuantía,146,2.92,15
+modalidad_de_contratacion,Selección abreviada subasta inversa,115,2.3,15
+modalidad_de_contratacion,Solicitud de información a los Proveedores,89,1.78,15
+modalidad_de_contratacion,Contratación régimen especial (con ofertas),67,1.34,15
+modalidad_de_contratacion,Contratación Directa (con ofertas),66,1.32,15
+modalidad_de_contratacion,Concurso de méritos abierto,27,0.54,15
+modalidad_de_contratacion,Licitación pública Obra Publica,26,0.52,15
+modalidad_de_contratacion,Licitación pública,26,0.52,15
+modalidad_de_contratacion,Licitación Pública Acuerdo Marco de Precios,7,0.14,15
+modalidad_de_contratacion,Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes,4,0.08,15
+modalidad_de_contratacion,Enajenación de bienes con subasta,1,0.02,15
+modalidad_de_contratacion,Subasta de prueba,1,0.02,15
+justificaci_n_modalidad_de,Servicios profesionales y apoyo a la gestión,2123,42.46,30
+justificaci_n_modalidad_de,Regla aplicable,1296,25.92,30
+justificaci_n_modalidad_de,Decreto 092 de 2017,710,14.2,30
+justificaci_n_modalidad_de,Presupuesto inferior al 10% de la menor cuantía,240,4.8,30
+justificaci_n_modalidad_de,Presupuesto menor al 10% de la Menor Cuantía,127,2.54,30
+justificaci_n_modalidad_de,Suministro de bienes y servicios de características técnicas uniformes y común utilización,115,2.3,30
+justificaci_n_modalidad_de,No Defenido,68,1.36,30
+justificaci_n_modalidad_de,No,53,1.06,30
+justificaci_n_modalidad_de,Ley 1150 de 2007,51,1.02,30
+justificaci_n_modalidad_de,Contratos o convenios Interadministrativos (valor cero),41,0.82,30
+justificaci_n_modalidad_de,Arrendamiento de inmuebles,30,0.6,30
+justificaci_n_modalidad_de,No existe pluralidad de oferentes en el mercado,29,0.58,30
+justificaci_n_modalidad_de,Contratos o convenios Interadministrativos (con valor),22,0.44,30
+justificaci_n_modalidad_de,Contratos para el desarrollo de actividades científicas y tecnológicas,19,0.38,30
+justificaci_n_modalidad_de,Ejecución de trabajos artísticos,18,0.36,30
+justificaci_n_modalidad_de,Prestamo de uso,11,0.22,30
+justificaci_n_modalidad_de,Prestación de servicios de salud,9,0.18,30
+justificaci_n_modalidad_de,"Artículo 49, Decreto 1510 de 2013",7,0.14,30
+justificaci_n_modalidad_de,Defensa y seguridad nacional,7,0.14,30
+justificaci_n_modalidad_de,Urgencia manifiesta,6,0.12,30
+duracion,0,345,6.9,349
+duracion,3,322,6.44,349
+duracion,4,316,6.32,349
+duracion,6,291,5.82,349
+duracion,2,281,5.62,349
+duracion,1,235,4.7,349
+duracion,5,217,4.34,349
+duracion,30,176,3.52,349
+duracion,8,165,3.3,349
+duracion,7,139,2.78,349
+duracion,10,124,2.48,349
+duracion,12,94,1.88,349
+duracion,11,87,1.74,349
+duracion,9,84,1.68,349
+duracion,90,84,1.68,349
+duracion,60,81,1.62,349
+duracion,120,72,1.44,349
+duracion,15,69,1.38,349
+duracion,180,65,1.3,349
+duracion,45,63,1.26,349
+unidad_de_duracion,día(s),2905,58.1,6
+unidad_de_duracion,Mes(es),2050,41.0,6
+unidad_de_duracion,Año(s),33,0.66,6
+unidad_de_duracion,Hora(s),7,0.14,6
+unidad_de_duracion,Semana(s),4,0.08,6
+unidad_de_duracion,No Especificado,1,0.02,6
+ciudad_de_la_unidad_de,Bogotá,1044,20.88,538
+ciudad_de_la_unidad_de,No Aplica,925,18.5,538
+ciudad_de_la_unidad_de,Medellín,242,4.84,538
+ciudad_de_la_unidad_de,Cali,213,4.26,538
+ciudad_de_la_unidad_de,Bucaramanga,103,2.06,538
+ciudad_de_la_unidad_de,Pasto,91,1.82,538
+ciudad_de_la_unidad_de,Cartagena,89,1.78,538
+ciudad_de_la_unidad_de,Neiva,62,1.24,538
+ciudad_de_la_unidad_de,Popayán,55,1.1,538
+ciudad_de_la_unidad_de,Pereira,54,1.08,538
+ciudad_de_la_unidad_de,Cúcuta,53,1.06,538
+ciudad_de_la_unidad_de,Ibagué,51,1.02,538
+ciudad_de_la_unidad_de,Barranquilla,45,0.9,538
+ciudad_de_la_unidad_de,Manizales,44,0.88,538
+ciudad_de_la_unidad_de,Santa Marta,44,0.88,538
+ciudad_de_la_unidad_de,Tunja,43,0.86,538
+ciudad_de_la_unidad_de,Villavicencio,40,0.8,538
+ciudad_de_la_unidad_de,Florencia,38,0.76,538
+ciudad_de_la_unidad_de,Envigado,38,0.76,538
+ciudad_de_la_unidad_de,Armenia,37,0.74,538
+nombre_de_la_unidad_de,CONTRATACION,149,2.98,1887
+nombre_de_la_unidad_de,SECRETARIA GENERAL,61,1.22,1887
+nombre_de_la_unidad_de,OFICINA DE CONTRATACION,57,1.14,1887
+nombre_de_la_unidad_de,SUBDIRECCION DE CONTRATACION,55,1.1,1887
+nombre_de_la_unidad_de,GESTIÓN CONTRACTUAL,54,1.08,1887
+nombre_de_la_unidad_de,UNIDAD DE CONTRATACION,51,1.02,1887
+nombre_de_la_unidad_de,GESTION CONTRACTUAL,41,0.82,1887
+nombre_de_la_unidad_de,DIRECCION DE CONTRATACION,40,0.8,1887
+nombre_de_la_unidad_de,GRUPO GESTION CONTRACTUAL,38,0.76,1887
+nombre_de_la_unidad_de,GERENCIA,37,0.74,1887
+nombre_de_la_unidad_de,OFICINA JURIDICA,34,0.68,1887
+nombre_de_la_unidad_de,CONTRATOS,32,0.64,1887
+nombre_de_la_unidad_de,CONTRATACIÓN,31,0.62,1887
+nombre_de_la_unidad_de,SECRETARIA DE SALUD,30,0.6,1887
+nombre_de_la_unidad_de,GRUPO DE CONTRATACION,30,0.6,1887
+nombre_de_la_unidad_de,RECTORIA,27,0.54,1887
+nombre_de_la_unidad_de,Gestión Contractual,24,0.48,1887
+nombre_de_la_unidad_de,UNIDAD DE CONTRATACIÓN GESTIÓN CONTRACTUAL MINSALUD,23,0.46,1887
+nombre_de_la_unidad_de,SECRETARIA DE INFRAESTRUCTURA,23,0.46,1887
+nombre_de_la_unidad_de,SECRETARIA DE GOBIERNO,22,0.44,1887
+proveedores_invitados,0,4783,95.66,120
+proveedores_invitados,1,38,0.76,120
+proveedores_invitados,5,13,0.26,120
+proveedores_invitados,31,10,0.2,120
+proveedores_invitados,7,6,0.12,120
+proveedores_invitados,6,6,0.12,120
+proveedores_invitados,8,5,0.1,120
+proveedores_invitados,2,5,0.1,120
+proveedores_invitados,42,5,0.1,120
+proveedores_invitados,10,4,0.08,120
+proveedores_invitados,4,4,0.08,120
+proveedores_invitados,3,4,0.08,120
+proveedores_invitados,14,3,0.06,120
+proveedores_invitados,374,2,0.04,120
+proveedores_invitados,25,2,0.04,120
+proveedores_invitados,165,2,0.04,120
+proveedores_invitados,12,2,0.04,120
+proveedores_invitados,46,2,0.04,120
+proveedores_invitados,17,2,0.04,120
+proveedores_invitados,19,2,0.04,120
+proveedores_con_invitacion,0,4864,97.28,30
+proveedores_con_invitacion,1,45,0.9,30
+proveedores_con_invitacion,5,14,0.28,30
+proveedores_con_invitacion,31,10,0.2,30
+proveedores_con_invitacion,7,7,0.14,30
+proveedores_con_invitacion,2,7,0.14,30
+proveedores_con_invitacion,4,6,0.12,30
+proveedores_con_invitacion,6,6,0.12,30
+proveedores_con_invitacion,8,5,0.1,30
+proveedores_con_invitacion,3,5,0.1,30
+proveedores_con_invitacion,42,5,0.1,30
+proveedores_con_invitacion,10,4,0.08,30
+proveedores_con_invitacion,9,2,0.04,30
+proveedores_con_invitacion,14,2,0.04,30
+proveedores_con_invitacion,17,2,0.04,30
+proveedores_con_invitacion,19,2,0.04,30
+proveedores_con_invitacion,25,1,0.02,30
+proveedores_con_invitacion,12,1,0.02,30
+proveedores_con_invitacion,103,1,0.02,30
+proveedores_con_invitacion,16,1,0.02,30
+visualizaciones_del,0,4198,83.96,139
+visualizaciones_del,1,56,1.12,139
+visualizaciones_del,3,32,0.64,139
+visualizaciones_del,2,31,0.62,139
+visualizaciones_del,10,29,0.58,139
+visualizaciones_del,7,29,0.58,139
+visualizaciones_del,9,28,0.56,139
+visualizaciones_del,23,26,0.52,139
+visualizaciones_del,8,25,0.5,139
+visualizaciones_del,5,25,0.5,139
+visualizaciones_del,12,24,0.48,139
+visualizaciones_del,14,20,0.4,139
+visualizaciones_del,6,19,0.38,139
+visualizaciones_del,4,19,0.38,139
+visualizaciones_del,13,18,0.36,139
+visualizaciones_del,15,18,0.36,139
+visualizaciones_del,24,16,0.32,139
+visualizaciones_del,21,14,0.28,139
+visualizaciones_del,11,13,0.26,139
+visualizaciones_del,16,13,0.26,139
+proveedores_que_manifestaron,0,5000,100.0,1
+respuestas_al_procedimiento,0,4426,88.52,49
+respuestas_al_procedimiento,1,184,3.68,49
+respuestas_al_procedimiento,2,74,1.48,49
+respuestas_al_procedimiento,3,45,0.9,49
+respuestas_al_procedimiento,4,36,0.72,49
+respuestas_al_procedimiento,5,29,0.58,49
+respuestas_al_procedimiento,6,24,0.48,49
+respuestas_al_procedimiento,8,18,0.36,49
+respuestas_al_procedimiento,7,14,0.28,49
+respuestas_al_procedimiento,12,12,0.24,49
+respuestas_al_procedimiento,34,12,0.24,49
+respuestas_al_procedimiento,10,11,0.22,49
+respuestas_al_procedimiento,15,9,0.18,49
+respuestas_al_procedimiento,30,8,0.16,49
+respuestas_al_procedimiento,14,7,0.14,49
+respuestas_al_procedimiento,9,7,0.14,49
+respuestas_al_procedimiento,19,6,0.12,49
+respuestas_al_procedimiento,42,6,0.12,49
+respuestas_al_procedimiento,22,5,0.1,49
+respuestas_al_procedimiento,24,5,0.1,49
+respuestas_externas,0,4961,99.22,9
+respuestas_externas,1,11,0.22,9
+respuestas_externas,32,10,0.2,9
+respuestas_externas,4,7,0.14,9
+respuestas_externas,42,5,0.1,9
+respuestas_externas,3,3,0.06,9
+respuestas_externas,37,1,0.02,9
+respuestas_externas,2,1,0.02,9
+respuestas_externas,6,1,0.02,9
+conteo_de_respuestas_a_ofertas,0,4978,99.56,13
+conteo_de_respuestas_a_ofertas,11,4,0.08,13
+conteo_de_respuestas_a_ofertas,3,3,0.06,13
+conteo_de_respuestas_a_ofertas,1,3,0.06,13
+conteo_de_respuestas_a_ofertas,18,2,0.04,13
+conteo_de_respuestas_a_ofertas,64,2,0.04,13
+conteo_de_respuestas_a_ofertas,5,2,0.04,13
+conteo_de_respuestas_a_ofertas,44,1,0.02,13
+conteo_de_respuestas_a_ofertas,4,1,0.02,13
+conteo_de_respuestas_a_ofertas,29,1,0.02,13
+conteo_de_respuestas_a_ofertas,10,1,0.02,13
+conteo_de_respuestas_a_ofertas,2,1,0.02,13
+conteo_de_respuestas_a_ofertas,34,1,0.02,13
+proveedores_unicos_con,0,4439,88.78,45
+proveedores_unicos_con,1,179,3.58,45
+proveedores_unicos_con,2,84,1.68,45
+proveedores_unicos_con,3,45,0.9,45
+proveedores_unicos_con,4,37,0.74,45
+proveedores_unicos_con,5,31,0.62,45
+proveedores_unicos_con,6,24,0.48,45
+proveedores_unicos_con,8,19,0.38,45
+proveedores_unicos_con,7,14,0.28,45
+proveedores_unicos_con,12,13,0.26,45
+proveedores_unicos_con,10,9,0.18,45
+proveedores_unicos_con,22,9,0.18,45
+proveedores_unicos_con,30,8,0.16,45
+proveedores_unicos_con,15,8,0.16,45
+proveedores_unicos_con,9,7,0.14,45
+proveedores_unicos_con,13,7,0.14,45
+proveedores_unicos_con,18,6,0.12,45
+proveedores_unicos_con,31,6,0.12,45
+proveedores_unicos_con,11,5,0.1,45
+proveedores_unicos_con,17,5,0.1,45
+numero_de_lotes,0,4798,95.96,52
+numero_de_lotes,2,27,0.54,52
+numero_de_lotes,3,20,0.4,52
+numero_de_lotes,4,18,0.36,52
+numero_de_lotes,5,12,0.24,52
+numero_de_lotes,31,11,0.22,52
+numero_de_lotes,14,10,0.2,52
+numero_de_lotes,1,10,0.2,52
+numero_de_lotes,7,7,0.14,52
+numero_de_lotes,8,6,0.12,52
+numero_de_lotes,20,5,0.1,52
+numero_de_lotes,6,5,0.1,52
+numero_de_lotes,11,5,0.1,52
+numero_de_lotes,9,5,0.1,52
+numero_de_lotes,10,5,0.1,52
+numero_de_lotes,16,4,0.08,52
+numero_de_lotes,21,3,0.06,52
+numero_de_lotes,15,3,0.06,52
+numero_de_lotes,13,3,0.06,52
+numero_de_lotes,61,3,0.06,52
+estado_del_procedimiento,Seleccionado,3064,61.28,8
+estado_del_procedimiento,Publicado,1491,29.82,8
+estado_del_procedimiento,Evaluación,317,6.34,8
+estado_del_procedimiento,Cancelado,86,1.72,8
+estado_del_procedimiento,Borrador,21,0.42,8
+estado_del_procedimiento,Abierto,17,0.34,8
+estado_del_procedimiento,Aprobado,3,0.06,8
+estado_del_procedimiento,En aprobación,1,0.02,8
+id_estado_del_procedimiento,70,2989,59.78,5
+id_estado_del_procedimiento,50,1494,29.88,5
+id_estado_del_procedimiento,60,407,8.14,5
+id_estado_del_procedimiento,100,67,1.34,5
+id_estado_del_procedimiento,0,43,0.86,5
+adjudicado,No,4501,90.02,2
+adjudicado,Si,499,9.98,2
+id_adjudicacion,No Adjudicado,4501,90.02,456
+id_adjudicacion,CO1.AWD.2053039,10,0.2,456
+id_adjudicacion,CO1.AWD.1724754,8,0.16,456
+id_adjudicacion,CO1.AWD.2259398,5,0.1,456
+id_adjudicacion,CO1.AWD.1257717,4,0.08,456
+id_adjudicacion,CO1.AWD.1728201,4,0.08,456
+id_adjudicacion,CO1.AWD.2015409,3,0.06,456
+id_adjudicacion,CO1.AWD.7501,3,0.06,456
+id_adjudicacion,CO1.AWD.2372108,2,0.04,456
+id_adjudicacion,CO1.AWD.1958247,2,0.04,456
+id_adjudicacion,CO1.AWD.390312,2,0.04,456
+id_adjudicacion,CO1.AWD.567644,2,0.04,456
+id_adjudicacion,CO1.AWD.470231,2,0.04,456
+id_adjudicacion,CO1.AWD.313606,2,0.04,456
+id_adjudicacion,CO1.AWD.1311202,2,0.04,456
+id_adjudicacion,CO1.AWD.1979893,2,0.04,456
+id_adjudicacion,CO1.AWD.2591036,2,0.04,456
+id_adjudicacion,CO1.AWD.2260104,2,0.04,456
+id_adjudicacion,CO1.AWD.2267805,2,0.04,456
+id_adjudicacion,CO1.AWD.1118624,2,0.04,456
+codigoproveedor,No Definido,4435,88.7,512
+codigoproveedor,708259437,8,0.16,512
+codigoproveedor,702826777,6,0.12,512
+codigoproveedor,702784810,5,0.1,512
+codigoproveedor,703072801,5,0.1,512
+codigoproveedor,700326028,4,0.08,512
+codigoproveedor,700895238,4,0.08,512
+codigoproveedor,701012155,3,0.06,512
+codigoproveedor,700754021,3,0.06,512
+codigoproveedor,701895278,3,0.06,512
+codigoproveedor,703801464,3,0.06,512
+codigoproveedor,700284011,2,0.04,512
+codigoproveedor,700698038,2,0.04,512
+codigoproveedor,733231955,2,0.04,512
+codigoproveedor,720545128,2,0.04,512
+codigoproveedor,700827017,2,0.04,512
+codigoproveedor,701178071,2,0.04,512
+codigoproveedor,700584071,2,0.04,512
+codigoproveedor,700679053,2,0.04,512
+codigoproveedor,702408279,2,0.04,512
+departamento_proveedor,No Definido,4644,92.88,29
+departamento_proveedor,Distrito Capital de Bogotá,125,2.5,29
+departamento_proveedor,Antioquia,32,0.64,29
+departamento_proveedor,Valle del Cauca,23,0.46,29
+departamento_proveedor,Cundinamarca,21,0.42,29
+departamento_proveedor,Boyacá,14,0.28,29
+departamento_proveedor,Cauca,13,0.26,29
+departamento_proveedor,Nariño,12,0.24,29
+departamento_proveedor,Atlántico,12,0.24,29
+departamento_proveedor,Santander,11,0.22,29
+departamento_proveedor,Caldas,11,0.22,29
+departamento_proveedor,Magdalena,10,0.2,29
+departamento_proveedor,Tolima,8,0.16,29
+departamento_proveedor,Norte de Santander,7,0.14,29
+departamento_proveedor,Bolívar,6,0.12,29
+departamento_proveedor,Córdoba,6,0.12,29
+departamento_proveedor,Huila,6,0.12,29
+departamento_proveedor,Putumayo,5,0.1,29
+departamento_proveedor,Quindío,5,0.1,29
+departamento_proveedor,Caquetá,4,0.08,29
+ciudad_proveedor,No Definido,4712,94.24,98
+ciudad_proveedor,Bogotá,68,1.36,98
+ciudad_proveedor,Medellín,18,0.36,98
+ciudad_proveedor,Cali,16,0.32,98
+ciudad_proveedor,Pasto,12,0.24,98
+ciudad_proveedor,Barranquilla,12,0.24,98
+ciudad_proveedor,Popayán,10,0.2,98
+ciudad_proveedor,Bucaramanga,8,0.16,98
+ciudad_proveedor,Manizales,6,0.12,98
+ciudad_proveedor,Tunja,6,0.12,98
+ciudad_proveedor,Armenia,5,0.1,98
+ciudad_proveedor,Cartagena,5,0.1,98
+ciudad_proveedor,Santa Marta,5,0.1,98
+ciudad_proveedor,Cúcuta,4,0.08,98
+ciudad_proveedor,Neiva,4,0.08,98
+ciudad_proveedor,Villavicencio,4,0.08,98
+ciudad_proveedor,Sincelejo,3,0.06,98
+ciudad_proveedor,Valledupar,3,0.06,98
+ciudad_proveedor,Ibagué,3,0.06,98
+ciudad_proveedor,Florencia,2,0.04,98
+valor_total_adjudicacion,0,4503,90.06,441
+valor_total_adjudicacion,206010800,8,0.16,441
+valor_total_adjudicacion,30000000,7,0.14,441
+valor_total_adjudicacion,15000000,5,0.1,441
+valor_total_adjudicacion,402601759,5,0.1,441
+valor_total_adjudicacion,25068000,5,0.1,441
+valor_total_adjudicacion,26209500,5,0.1,441
+valor_total_adjudicacion,40000000,4,0.08,441
+valor_total_adjudicacion,19879585,4,0.08,441
+valor_total_adjudicacion,1634865104,3,0.06,441
+valor_total_adjudicacion,4000000,3,0.06,441
+valor_total_adjudicacion,36400000,3,0.06,441
+valor_total_adjudicacion,8000000,3,0.06,441
+valor_total_adjudicacion,25000000,2,0.04,441
+valor_total_adjudicacion,28000000,2,0.04,441
+valor_total_adjudicacion,1277180442,2,0.04,441
+valor_total_adjudicacion,45000000,2,0.04,441
+valor_total_adjudicacion,10000000,2,0.04,441
+valor_total_adjudicacion,95000000,2,0.04,441
+valor_total_adjudicacion,75000000,2,0.04,441
+nombre_del_adjudicador,No Adjudicado,4501,90.02,427
+nombre_del_adjudicador,JOHANNA ELVIRA SANTOS RINCON,10,0.2,427
+nombre_del_adjudicador,CAMILO ARTURO SALAMANCA OLAVE,8,0.16,427
+nombre_del_adjudicador,Adriana Marisol Muñoz Rebolledo,6,0.12,427
+nombre_del_adjudicador,BLANCA ROCIO AGUDELO CRUZ,5,0.1,427
+nombre_del_adjudicador,Ivan Dario Pachon Barreto,5,0.1,427
+nombre_del_adjudicador,CRISTIAN DAVID MEDINA RAMIREZ,4,0.08,427
+nombre_del_adjudicador,MONICA GONZALEZ SALAZAR,4,0.08,427
+nombre_del_adjudicador,Monica Cecilia Siachica Palacios,4,0.08,427
+nombre_del_adjudicador,ANDREA PATINO PINILLA,3,0.06,427
+nombre_del_adjudicador,Sandra Zamora,3,0.06,427
+nombre_del_adjudicador,Juan David Cardenas Cabeza,3,0.06,427
+nombre_del_adjudicador,DUNIA SEMMIR MONTANEZ JIMENEZ,3,0.06,427
+nombre_del_adjudicador,Angela Rocio Rodriguez Rodriguez,3,0.06,427
+nombre_del_adjudicador,FERMIN ROMERO ESQUIVEL,2,0.04,427
+nombre_del_adjudicador,ANA MARIA OSPINO ESCOBAR,2,0.04,427
+nombre_del_adjudicador,MARIA ISABEL ROJAS VASQUEZ,2,0.04,427
+nombre_del_adjudicador,JOSE IVAN SUAREZ,2,0.04,427
+nombre_del_adjudicador,OSCAR LEONARDO ALVAREZ MENESES,2,0.04,427
+nombre_del_adjudicador,Celina Carmona,2,0.04,427
+nombre_del_proveedor,No Definido,4435,88.7,512
+nombre_del_proveedor,JJA PRODUCCIONES SAS,8,0.16,512
+nombre_del_proveedor,NVP LAB,6,0.12,512
+nombre_del_proveedor,VITAL TECNOLOGIA MEDICA - VITAL LIMITADA,5,0.1,512
+nombre_del_proveedor,EQUIMED LTDA,5,0.1,512
+nombre_del_proveedor,Aseguradora Solidaria de Colombia Entidad Cooperativa.,4,0.08,512
+nombre_del_proveedor,PINZUAR SAS,4,0.08,512
+nombre_del_proveedor,CASA CIENTIFICA BLANCO Y COMPAÑIA SAS,3,0.06,512
+nombre_del_proveedor,LABORATORIOS GOTHAPLAST,3,0.06,512
+nombre_del_proveedor,Avántika Colombia S.A.S,3,0.06,512
+nombre_del_proveedor,SMITH & NEPHEW,3,0.06,512
+nombre_del_proveedor,ORGANIZACION TERPEL S.A.,2,0.04,512
+nombre_del_proveedor,UNIVERSIDAD NACIONAL DE COLOMBIA,2,0.04,512
+nombre_del_proveedor,CONSORCIO MNF,2,0.04,512
+nombre_del_proveedor,GP KANGURO SAS,2,0.04,512
+nombre_del_proveedor,COMERCIALIZADORA Y DISTRIBUIDORA TORRES S.A.S,2,0.04,512
+nombre_del_proveedor,M&D MEDICAL DEVICES S.A.S,2,0.04,512
+nombre_del_proveedor,GRAN FERRETERIA INDUSTRIAL SAS,2,0.04,512
+nombre_del_proveedor,CAJA DE COMPENSACION FAMILIAR COMPENSAR,2,0.04,512
+nombre_del_proveedor,ANNAR DIAGNOSTICA IMPORT S.A.S.,2,0.04,512
+nit_del_proveedor_adjudicado,No Definido,4772,95.44,196
+nit_del_proveedor_adjudicado,901235624,8,0.16,196
+nit_del_proveedor_adjudicado,900730558,6,0.12,196
+nit_del_proveedor_adjudicado,860524654,4,0.08,196
+nit_del_proveedor_adjudicado,860502528,3,0.06,196
+nit_del_proveedor_adjudicado,830061856,3,0.06,196
+nit_del_proveedor_adjudicado,890101977,3,0.06,196
+nit_del_proveedor_adjudicado,900124455,3,0.06,196
+nit_del_proveedor_adjudicado,899999063,2,0.04,196
+nit_del_proveedor_adjudicado,830053126,2,0.04,196
+nit_del_proveedor_adjudicado,900468666,2,0.04,196
+nit_del_proveedor_adjudicado,830025281,2,0.04,196
+nit_del_proveedor_adjudicado,901438733,2,0.04,196
+nit_del_proveedor_adjudicado,901384593,2,0.04,196
+nit_del_proveedor_adjudicado,900587343,2,0.04,196
+nit_del_proveedor_adjudicado,860053274,2,0.04,196
+nit_del_proveedor_adjudicado,830070192,2,0.04,196
+nit_del_proveedor_adjudicado,800077635,2,0.04,196
+nit_del_proveedor_adjudicado,817002635,1,0.02,196
+nit_del_proveedor_adjudicado,900363690,1,0.02,196
+codigo_principal_de_categoria,V1.80111600,1301,26.02,1071
+codigo_principal_de_categoria,V1.80111701,277,5.54,1071
+codigo_principal_de_categoria,V1.80111620,184,3.68,1071
+codigo_principal_de_categoria,V1.80111500,164,3.28,1071
+codigo_principal_de_categoria,V1.85101600,141,2.82,1071
+codigo_principal_de_categoria,V1.85101601,83,1.66,1071
+codigo_principal_de_categoria,V1.80111601,81,1.62,1071
+codigo_principal_de_categoria,V1.80161500,79,1.58,1071
+codigo_principal_de_categoria,V1.80111501,74,1.48,1071
+codigo_principal_de_categoria,UNSPECIFIED,52,1.04,1071
+codigo_principal_de_categoria,V1.80101600,39,0.78,1071
+codigo_principal_de_categoria,V1.80111700,35,0.7,1071
+codigo_principal_de_categoria,V1.80101500,33,0.66,1071
+codigo_principal_de_categoria,V1.81101500,31,0.62,1071
+codigo_principal_de_categoria,V1.80131500,28,0.56,1071
+codigo_principal_de_categoria,V1.85101604,28,0.56,1071
+codigo_principal_de_categoria,V1.85121600,27,0.54,1071
+codigo_principal_de_categoria,V1.72102900,26,0.52,1071
+codigo_principal_de_categoria,V1.93141500,26,0.52,1071
+codigo_principal_de_categoria,V1.80161504,24,0.48,1071
+estado_de_apertura_del_proceso,Abierto,4349,86.98,2
+estado_de_apertura_del_proceso,Cerrado,651,13.02,2
+tipo_de_contrato,Prestación de servicios,3224,64.48,19
+tipo_de_contrato,Decreto 092 de 2017,710,14.2,19
+tipo_de_contrato,Suministros,415,8.3,19
+tipo_de_contrato,Otro,191,3.82,19
+tipo_de_contrato,Compraventa,166,3.32,19
+tipo_de_contrato,Obra,88,1.76,19
+tipo_de_contrato,No,52,1.04,19
+tipo_de_contrato,No Especificado,38,0.76,19
+tipo_de_contrato,Arrendamiento de inmuebles,30,0.6,19
+tipo_de_contrato,Consultoría,20,0.4,19
+tipo_de_contrato,Seguros,20,0.4,19
+tipo_de_contrato,Comodato,11,0.22,19
+tipo_de_contrato,Arrendamiento de muebles,10,0.2,19
+tipo_de_contrato,Interventoría,9,0.18,19
+tipo_de_contrato,Acuerdo Marco de Precios,7,0.14,19
+tipo_de_contrato,Servicios financieros,4,0.08,19
+tipo_de_contrato,Operaciones de Crédito Público,3,0.06,19
+tipo_de_contrato,Venta muebles,1,0.02,19
+tipo_de_contrato,Asociación Público Privada,1,0.02,19
+subtipo_de_contrato,No Definido,5000,100.0,1
+categorias_adicionales,No definido,4645,92.9,321
+categorias_adicionales,V180111701,5,0.1,321
+categorias_adicionales,"V170141701, V170141702, V170141703, V170141704, V170141705, V170141706, V170141707, V170141708, V170141709, V170141710, V193141907, V193141909",4,0.08,321
+categorias_adicionales,"V141116100, V181141500",4,0.08,321
+categorias_adicionales,"V180111600, V180111700",3,0.06,321
+categorias_adicionales,V180161500,3,0.06,321
+categorias_adicionales,"V173151900, V182121500",3,0.06,321
+categorias_adicionales,V190101501,2,0.04,321
+categorias_adicionales,V180111600,2,0.04,321
+categorias_adicionales,"V180111600, V180111620",2,0.04,321
+categorias_adicionales,"V112161500, V141106200, V141116100",2,0.04,321
+categorias_adicionales,V180111501,2,0.04,321
+categorias_adicionales,V184131600,2,0.04,321
+categorias_adicionales,V172103300,2,0.04,321
+categorias_adicionales,V115101504,2,0.04,321
+categorias_adicionales,"V110101516, V110121500, V110121601, V110121702, V110122100, V110151500, V110151517, V110151518, V110151520, V110151600, V110161503, V110171800, V110191500, V110191705, V111101500, V111111600, V111111700, V111111800, V111151700, V111162114, V112141503, V112161702, V112161805, V112161913, V112162201, V112164501, V112171504, V112352106, V112352204, V112352211, V113111016, V113111220, V121101800, V123151514, V123151703, V124111502, V124112502, V124121503, V124121807, V124122002, V126121616, V1271115",2,0.04,321
+categorias_adicionales,"V180111500, V180111700",2,0.04,321
+categorias_adicionales,V180111604,2,0.04,321
+categorias_adicionales,"V180111504, V180111600",2,0.04,321
+categorias_adicionales,"V180111500, V180111600",2,0.04,321
+codigo_entidad,700698038,67,1.34,1848
+codigo_entidad,702271321,53,1.06,1848
+codigo_entidad,702066010,41,0.82,1848
+codigo_entidad,703000075,33,0.66,1848
+codigo_entidad,700663107,25,0.5,1848
+codigo_entidad,702523150,25,0.5,1848
+codigo_entidad,702769076,24,0.48,1848
+codigo_entidad,702729500,24,0.48,1848
+codigo_entidad,703038141,24,0.48,1848
+codigo_entidad,718046428,23,0.46,1848
+codigo_entidad,701515082,23,0.46,1848
+codigo_entidad,700637051,23,0.46,1848
+codigo_entidad,700676059,22,0.44,1848
+codigo_entidad,701321135,22,0.44,1848
+codigo_entidad,702192410,21,0.42,1848
+codigo_entidad,701715203,21,0.42,1848
+codigo_entidad,703301051,21,0.42,1848
+codigo_entidad,703949024,21,0.42,1848
+codigo_entidad,700447030,20,0.4,1848
+codigo_entidad,700774011,19,0.38,1848
+estado_resumen,Presentación de oferta,3934,78.68,12
+estado_resumen,Adjudicado,446,8.92,12
+estado_resumen,Fase de ofertas,425,8.5,12
+estado_resumen,Presentación de observaciones,88,1.76,12
+estado_resumen,Manifestación de interés (Menor Cuantía),43,0.86,12
+estado_resumen,No Definido,43,0.86,12
+estado_resumen,Clarification submission,11,0.22,12
+estado_resumen,Selección de ofertas (borrador),3,0.06,12
+estado_resumen,Estimate Phase,3,0.06,12
+estado_resumen,Fase de Selección (Presentación de ofertas),2,0.04,12
+estado_resumen,Proceso de ofertas,1,0.02,12
+estado_resumen,Pré-Calificación de competidores,1,0.02,12

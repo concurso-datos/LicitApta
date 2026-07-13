@@ -1,0 +1,46 @@
+# --- Datos (nunca se versionan; ver PRD sección 10.1) ---
+data/raw/*
+data/curated/*
+data/features/*
+data/warehouse/*
+data/external/*
+# ...pero conservamos la estructura de carpetas y muestras pequeñas de prueba
+!data/**/
+!data/**/.gitkeep
+!tests/fixtures/**
+
+# --- Secretos ---
+.env
+config/settings.yaml
+*.local.yaml
+
+# --- Artefactos de modelos (Milestones posteriores) ---
+models/supervised/*.pkl
+models/supervised/*.joblib
+models/embeddings/*.index
+models/embeddings/*.faiss
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# --- Herramientas ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- SO / editor ---
+.DS_Store
+Thumbs.db

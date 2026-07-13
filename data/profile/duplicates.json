@@ -1,0 +1,20 @@
+{
+  "total_rows": 5000,
+  "exact_duplicates": 0,
+  "socrata_id_duplicates": 0,
+  "socrata_id_nulls": 0,
+  "unique_processes": 4914,
+  "process_id_duplicates_count": 46,
+  "extra_snapshot_rows": 86,
+  "pct_redundant_rows": 1.72,
+  "version_distribution": {
+    "1": 4868,
+    "2": 28,
+    "3": 8,
+    "4": 6,
+    "5": 2,
+    "8": 1,
+    "10": 1
+  },
+  "note": "Los duplicados por id_del_proceso son snapshots normales (adendas/fases). La deduplicación (conservar la versión más reciente) se implementa en M2 (PRD §11.4)."
+}

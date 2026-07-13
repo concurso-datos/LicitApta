@@ -1,0 +1,194 @@
+# LicitApta — Esquema esperado del dataset SECOP II (p6dx-8zbt)
+# BASELINE validado contra la API el 2026-07-12 (Milestone 1).
+#
+# Regla de oro (PRD 7.2): ningún módulo puede usar una columna que no esté aquí
+# y confirmada contra la API. Los `field_name` son los nombres REALES de la API
+# SODA2 (no los nombres visibles del PRD, que difieren en varios casos).
+#
+# `required: true`  -> si falta en la API, el pipeline se detiene (fail-fast).
+# `required: false` -> columna presente y documentada, pero no crítica para el core.
+
+dataset_id: "p6dx-8zbt"
+dataset_name: "SECOP II - Procesos de Contratación"
+validated_at: "2026-07-12"
+total_columns_at_validation: 59
+
+# Clave primaria del hecho.
+primary_key: "id_del_proceso"
+
+# Campos usados como proxy de competencia, en orden de preferencia (mitiga R-02).
+# El diseño del Índice de Oportunidad (Milestone 4) debe elegir según completitud real.
+competition_proxy_fields:
+  - "conteo_de_respuestas_a_ofertas"
+  - "respuestas_al_procedimiento"
+  - "proveedores_que_manifestaron"
+  - "proveedores_invitados"
+
+# Subconjunto crítico cuya completitud se reporta explícitamente en cada ingesta (R-02).
+critical_completeness_fields:
+  - "id_del_proceso"
+  - "conteo_de_respuestas_a_ofertas"
+  - "respuestas_al_procedimiento"
+  - "proveedores_que_manifestaron"
+  - "precio_base"
+  - "modalidad_de_contratacion"
+  - "codigo_principal_de_categoria"
+  - "departamento_entidad"
+  - "fecha_de_publicacion_del"
+  - "fecha_de_ultima_publicaci"
+
+columns:
+  # --- Identificación / entidad ---
+  - field_name: "id_del_proceso"
+    visible_name: "ID del Proceso"
+    data_type: "text"
+    required: true
+  - field_name: "referencia_del_proceso"
+    visible_name: "Referencia del Proceso"
+    data_type: "text"
+    required: false
+  - field_name: "entidad"
+    visible_name: "Entidad"
+    data_type: "text"
+    required: true
+  - field_name: "nit_entidad"
+    visible_name: "Nit Entidad"
+    data_type: "text"
+    required: true
+  - field_name: "departamento_entidad"
+    visible_name: "Departamento Entidad"
+    data_type: "text"
+    required: true
+  - field_name: "ciudad_entidad"
+    visible_name: "Ciudad Entidad"
+    data_type: "text"
+    required: true
+  - field_name: "ordenentidad"
+    visible_name: "OrdenEntidad"
+    data_type: "text"
+    required: false
+  - field_name: "codigo_pci"
+    visible_name: "Entidad Centralizada"
+    data_type: "text"
+    required: false
+    note: >-
+      DISCREPANCIA PRD: el nombre visible es 'Entidad Centralizada' pero el
+      field_name real es 'codigo_pci'. Validar semántica antes de usar en M2.
+
+  # --- Texto libre (insumo Fase 5 embeddings; persistir en Curated, corrige IC-03) ---
+  - field_name: "nombre_del_procedimiento"
+    visible_name: "Nombre del Procedimiento"
+    data_type: "text"
+    required: true
+  - field_name: "descripci_n_del_procedimiento"
+    visible_name: "Descripción del Procedimiento"
+    data_type: "text"
+    required: true
+
+  # --- Fase / fechas ---
+  - field_name: "fase"
+    visible_name: "Fase"
+    data_type: "text"
+    required: true
+  - field_name: "fecha_de_publicacion_del"
+    visible_name: "Fecha de Publicacion del Proceso"
+    data_type: "calendar_date"
+    required: true
+  - field_name: "fecha_de_ultima_publicaci"
+    visible_name: "Fecha de Ultima Publicación"
+    data_type: "calendar_date"
+    required: true
+    note: "Usado para deduplicación (IC-04) y cargas incrementales (R-06)."
+  - field_name: "fecha_de_recepcion_de"
+    visible_name: "Fecha de Recepcion de Respuestas"
+    data_type: "calendar_date"
+    required: false
+  - field_name: "fecha_de_apertura_de_respuesta"
+    visible_name: "Fecha de Apertura de Respuesta"
+    data_type: "calendar_date"
+    required: false
+  - field_name: "fecha_de_apertura_efectiva"
+    visible_name: "Fecha de Apertura Efectiva"
+    data_type: "calendar_date"
+    required: false
+
+  # --- Presupuesto / modalidad / contrato ---
+  - field_name: "precio_base"
+    visible_name: "Precio Base"
+    data_type: "number"
+    required: true
+  - field_name: "modalidad_de_contratacion"
+    visible_name: "Modalidad de Contratacion"
+    data_type: "text"
+    required: true
+  - field_name: "justificaci_n_modalidad_de"
+    visible_name: "Justificación Modalidad de Contratación"
+    data_type: "text"
+    required: false
+  - field_name: "duracion"
+    visible_name: "Duracion"
+    data_type: "number"
+    required: false
+  - field_name: "unidad_de_duracion"
+    visible_name: "Unidad de Duracion"
+    data_type: "text"
+    required: false
+  - field_name: "tipo_de_contrato"
+    visible_name: "Tipo de Contrato"
+    data_type: "text"
+    required: false
+  - field_name: "subtipo_de_contrato"
+    visible_name: "Subtipo de Contrato"
+    data_type: "text"
+    required: false
+  - field_name: "codigo_principal_de_categoria"
+    visible_name: "Codigo Principal de Categoria"
+    data_type: "text"
+    required: true
+
+  # --- Señales de competencia ---
+  - field_name: "proveedores_invitados"
+    visible_name: "Proveedores Invitados"
+    data_type: "number"
+    required: false
+  - field_name: "proveedores_que_manifestaron"
+    visible_name: "Proveedores que Manifestaron Interes"
+    data_type: "number"
+    required: true
+  - field_name: "respuestas_al_procedimiento"
+    visible_name: "Respuestas al Procedimiento"
+    data_type: "number"
+    required: true
+  - field_name: "conteo_de_respuestas_a_ofertas"
+    visible_name: "Conteo de Respuestas a Ofertas"
+    data_type: "number"
+    required: true
+    note: "Proxy primario de competencia (Variable objetivo, PRD 12.2)."
+  - field_name: "proveedores_unicos_con"
+    visible_name: "Proveedores Unicos con Respuestas"
+    data_type: "number"
+    required: false
+    note: >-
+      DISCREPANCIA PRD: el PRD lo llamó 'Proveedores Únicos que Manifestaron
+      Interés'; el campo real es 'Proveedores Unicos con Respuestas' (semántica
+      distinta: respuestas, no manifestaciones de interés).
+
+  # --- Estado / resultado (uso ético restringido, PRD 8.3) ---
+  - field_name: "estado_del_procedimiento"
+    visible_name: "Estado del Procedimiento"
+    data_type: "text"
+    required: true
+  - field_name: "estado_de_apertura_del_proceso"
+    visible_name: "Estado de Apertura del Proceso"
+    data_type: "text"
+    required: true
+  - field_name: "adjudicado"
+    visible_name: "Adjudicado"
+    data_type: "text"
+    required: false
+
+  # --- Trazabilidad / salida ---
+  - field_name: "urlproceso"
+    visible_name: "URLProceso"
+    data_type: "url"
+    required: true

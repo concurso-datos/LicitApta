@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "licitapta"
+version = "0.1.0"
+description = "Motor de inteligencia de oportunidades de contratación pública para PYMES colombianas, basado en SECOP II."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Equipo LicitApta" }]
+
+# Milestone 1 — solo dependencias de ingesta, validación de esquema,
+# diccionario de datos y almacenamiento en Parquet.
+# (Sin ML, DuckDB ni dashboard: se añadirán en milestones posteriores.)
+dependencies = [
+    "requests>=2.31",
+    "tenacity>=8.2",
+    "pandas>=2.1",
+    "pyarrow>=14.0",
+    "PyYAML>=6.0",
+    "python-dotenv>=1.0",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-mock>=3.12",
+    "responses>=0.24",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+licitapta-ingest = "ingestion.cli:main"
+licitapta-profile = "profiling.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# runner.py genera contenido Markdown; las cadenas largas son datos, no código.
+"src/profiling/runner.py" = ["E501"]
+# integrity.py contiene descripciones de reglas de negocio que exceden 100 caracteres.
+"src/profiling/integrity.py" = ["E501"]
+# categoricals.py contiene comprehensions con strings de descripción.
+"src/profiling/categoricals.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
